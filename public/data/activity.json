@@ -1,6 +1,146 @@
 {
-  "generatedAt": "2026-11-28T04:56:34.680Z",
+  "generatedAt": "2026-11-28T13:46:53.022Z",
   "commits": [
+    {
+      "id": "9a4ddb84d43f",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Serve the web build from Netlify with the same headers as nginx",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/9a4ddb84d43f157fed70189b055a7db76d4eed82",
+      "language": "Python",
+      "at": "2026-11-28T13:24:30Z"
+    },
+    {
+      "id": "3e7378db0fdf",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Merge main into feat/form-catalog",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/3e7378db0fdf04fde7c2276e913ce14d70b4d364",
+      "language": "Python",
+      "at": "2026-11-28T13:02:05Z"
+    },
+    {
+      "id": "fd841e55d1e5",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Write down how to contribute and run CI's checks locally",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/fd841e55d1e57893afe19a8ed63bb89fba7e84a5",
+      "language": "Python",
+      "at": "2026-11-28T13:01:45Z"
+    },
+    {
+      "id": "bc520ea1f907",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Describe forms as data and plan for accounts that act for many people",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/bc520ea1f907650c786acbb2bbb4d6f176f25b76",
+      "language": "Python",
+      "at": "2026-11-28T13:00:36Z"
+    },
+    {
+      "id": "4606132f2df0",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Keep sessions and rate limits in Redis, require idempotency keys, log every request",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/4606132f2df03a254d744382ee5c06098105901c",
+      "language": "Python",
+      "at": "2026-11-28T12:54:27Z"
+    },
+    {
+      "id": "0da87f52c53f",
+      "visibility": "public",
+      "kind": "feat",
+      "message": "Add the agent skeleton and drop the rule-based parser",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/0da87f52c53fa1419b0feef5904caa251193bf82",
+      "language": "Python",
+      "at": "2026-11-28T12:09:34Z"
+    },
+    {
+      "id": "0e95015529d6",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Fill scheme forms from the confirmed profile and submit only after consent and OTP",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/0e95015529d62cdafc96f5fbae90e456584df395",
+      "language": "Python",
+      "at": "2026-11-28T12:05:28Z"
+    },
+    {
+      "id": "92cafd6c748d",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Understand Hindi and Hinglish answers and confirm each fact before using it",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/92cafd6c748d7dda429660eab7341a5ac4ac9f3c",
+      "language": "Python",
+      "at": "2026-11-28T09:06:20Z"
+    },
+    {
+      "id": "68e60a7909d0",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Let people speak by holding one button, and say why when a turn is cut",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/68e60a7909d0f7f5d95fb0e1ff77704fc6309faa",
+      "language": "Python",
+      "at": "2026-11-28T08:13:06Z"
+    },
+    {
+      "id": "4a0d41e5799e",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Decide scheme eligibility with fixed rules, never an AI guess",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/4a0d41e5799e144f596ce19e375545a8fb439969",
+      "language": "Python",
+      "at": "2026-11-28T08:00:55Z"
+    },
+    {
+      "id": "7328abfa51f0",
+      "visibility": "public",
+      "kind": "fix",
+      "message": "Fix const overlay so the app compiles",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/7328abfa51f00a86bdae9c4bae8e0e387ed07f55",
+      "language": "Python",
+      "at": "2026-11-28T07:59:00Z"
+    },
+    {
+      "id": "649fda9d4eba",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Keep the connectivity banner readable on wide screens",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/649fda9d4ebaa8ac35adac8dcb500935f16259ff",
+      "language": "Python",
+      "at": "2026-11-28T07:58:06Z"
+    },
+    {
+      "id": "6bcde4f77bc1",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Show the user when the internet drops and when it comes back",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/6bcde4f77bc1ef153f812245adce63ecbbfd73b8",
+      "language": "Python",
+      "at": "2026-11-28T07:54:16Z"
+    },
+    {
+      "id": "0503cce931f0",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Set up Sahayak: FastAPI auth, Flutter app, Docker Compose and CI",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/0503cce931f012b011e37a4dcb482f86731e5504",
+      "language": "Python",
+      "at": "2026-11-28T07:51:48Z"
+    },
     {
       "id": "045699e13ca7",
       "visibility": "personal",
@@ -1853,150 +1993,10 @@
       "url": "https://github.com/yashdagar/zomato-prep/commit/e0b301bfd1948c7626b7636211e55159e9b383ab",
       "language": "Go",
       "at": "2026-10-29T23:15:00Z"
-    },
-    {
-      "id": "e0b301bfd194",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "feat(httpx): add rate limit middleware that returns 429",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/e0b301bfd1948c7626b7636211e55159e9b383ab",
-      "language": "Go",
-      "at": "2026-10-29T23:15:00Z"
-    },
-    {
-      "id": "e0b301bfd194",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(httpx): add rate limit middleware that returns 429",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/e0b301bfd1948c7626b7636211e55159e9b383ab",
-      "language": "Go",
-      "at": "2026-10-29T23:15:00Z"
-    },
-    {
-      "id": "f45e9402ad36",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test(ratelimit): add table-driven token bucket tests with a fake clock",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/f45e9402ad365f93a11e91b67e9aab9da8f75a01",
-      "language": "Go",
-      "at": "2026-10-29T22:02:00Z"
-    },
-    {
-      "id": "f45e9402ad36",
-      "visibility": "personal",
-      "kind": "test",
-      "message": "test(ratelimit): add table-driven token bucket tests with a fake clock",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/f45e9402ad365f93a11e91b67e9aab9da8f75a01",
-      "language": "Go",
-      "at": "2026-10-29T22:02:00Z"
-    },
-    {
-      "id": "f45e9402ad36",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test(ratelimit): add table-driven token bucket tests with a fake clock",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/f45e9402ad365f93a11e91b67e9aab9da8f75a01",
-      "language": "Go",
-      "at": "2026-10-29T22:02:00Z"
-    },
-    {
-      "id": "ebc067eb2dc9",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "Add Experiment-6 (GloVe embeddings and N-gram language model)",
-      "repo": "yashdagar/CLNLP",
-      "url": "https://github.com/yashdagar/CLNLP/commit/ebc067eb2dc9dc82e03b443689ddf7c6cd153c57",
-      "language": "Jupyter Notebook",
-      "at": "2026-10-29T03:44:22Z"
-    },
-    {
-      "id": "66df100921f3",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(ratelimit): add Limiter interface and fixed window limiter",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/66df100921f326e9919138b4bad9208559500d44",
-      "language": "Go",
-      "at": "2026-10-28T13:00:00Z"
-    },
-    {
-      "id": "66df100921f3",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "feat(ratelimit): add Limiter interface and fixed window limiter",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/66df100921f326e9919138b4bad9208559500d44",
-      "language": "Go",
-      "at": "2026-10-28T13:00:00Z"
-    },
-    {
-      "id": "66df100921f3",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(ratelimit): add Limiter interface and fixed window limiter",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/66df100921f326e9919138b4bad9208559500d44",
-      "language": "Go",
-      "at": "2026-10-28T13:00:00Z"
-    },
-    {
-      "id": "0a631ce58556",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(ratelimit): add token bucket limiter with lazy refill",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/0a631ce585565b4266d60325416b1a28081de969",
-      "language": "Go",
-      "at": "2026-10-28T12:42:00Z"
-    },
-    {
-      "id": "0a631ce58556",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "feat(ratelimit): add token bucket limiter with lazy refill",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/0a631ce585565b4266d60325416b1a28081de969",
-      "language": "Go",
-      "at": "2026-10-28T12:42:00Z"
-    },
-    {
-      "id": "0a631ce58556",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(ratelimit): add token bucket limiter with lazy refill",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/0a631ce585565b4266d60325416b1a28081de969",
-      "language": "Go",
-      "at": "2026-10-28T12:42:00Z"
-    },
-    {
-      "id": "707240f187a3",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Record the Zomato SDE-1 offer",
-      "repo": "yashdagar/job-hunt",
-      "url": "https://github.com/yashdagar/job-hunt/commit/707240f187a3bc763e191f61ec19fb598dd905bb",
-      "language": "HTML",
-      "at": "2026-10-28T08:56:44Z"
-    },
-    {
-      "id": "6c46d696803d",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test(zt): gate the Redis window test behind a redis build tag",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/6c46d696803daae41afeebeb7a026ff2fc6f77fa",
-      "language": "Go",
-      "at": "2026-10-26T18:18:00Z"
     }
   ],
   "totals": {
-    "year": 615,
+    "year": 629,
     "streak": 2
   }
 }
