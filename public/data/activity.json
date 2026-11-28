@@ -1,6 +1,146 @@
 {
-  "generatedAt": "2026-11-28T13:46:53.022Z",
+  "generatedAt": "2026-11-28T21:28:09.590Z",
   "commits": [
+    {
+      "id": "710fac93d023",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Deploy the backend to Azure and Render after each image build",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/710fac93d023e372c2dcd7926d1897a5e32f6502",
+      "language": "Python",
+      "at": "2026-11-28T20:35:42Z"
+    },
+    {
+      "id": "ee9d77a0ae93",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Store the four in-scope schemes in the database",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/ee9d77a0ae938204be8633f57e8f37905238b747",
+      "language": "Python",
+      "at": "2026-11-28T20:35:00Z"
+    },
+    {
+      "id": "2d5728ece744",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Run CI jobs only for the code a change touches",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/2d5728ece7442c2d81e02f1d551221fb6291e625",
+      "language": "Python",
+      "at": "2026-11-28T20:20:31Z"
+    },
+    {
+      "id": "764de4b9185d",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Send the website's API calls to Azure",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/764de4b9185da110468442953b6c9d9d869153f9",
+      "language": "Python",
+      "at": "2026-11-28T20:10:31Z"
+    },
+    {
+      "id": "046eaa22175d",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Run turns on Groq and Gemini and read the name back",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/046eaa22175d3bdd88663cbfee4281f861ec6df2",
+      "language": "Python",
+      "at": "2026-11-28T19:55:36Z"
+    },
+    {
+      "id": "a5b55cb3a0f4",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Publish the backend image to GHCR on every merge to main",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/a5b55cb3a0f49f614c305ccb227fa8180faa2ea7",
+      "language": "Python",
+      "at": "2026-11-28T18:34:05Z"
+    },
+    {
+      "id": "75e3d0e07e31",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Forward the Netlify site's /api to the Render backend",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/75e3d0e07e31dd85e3e057dfea2f7cfa4f73c242",
+      "language": "Python",
+      "at": "2026-11-28T18:21:41Z"
+    },
+    {
+      "id": "1ec0aadaa98f",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Configure Groq and Gemini instead of OpenAI",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/1ec0aadaa98f23c9bc55d44481441b9ba074f997",
+      "language": "Python",
+      "at": "2026-11-28T18:17:40Z"
+    },
+    {
+      "id": "af4a3ec40b64",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Show the OTP on screen in the hosted demo and let the app resume the open conversation",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/af4a3ec40b64e9bc3036eed7914c19a7f26b1a5d",
+      "language": "Python",
+      "at": "2026-11-28T17:28:57Z"
+    },
+    {
+      "id": "c135e7baf7f7",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Redraw every Lottie scene as a detailed isometric illustration and layer the voice wave",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/c135e7baf7f7bf5164b38ffb23797254401a3bd0",
+      "language": "Python",
+      "at": "2026-11-28T17:25:05Z"
+    },
+    {
+      "id": "e1871fecc084",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Use Neon for Postgres and accept its connection string",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/e1871fecc0841105efacf4e22eed50d706a04733",
+      "language": "Python",
+      "at": "2026-11-28T16:56:39Z"
+    },
+    {
+      "id": "66a3bc6857eb",
+      "visibility": "public",
+      "kind": "feat",
+      "message": "Add hand-written Lottie animations to the splash, language, voice and offline states",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/66a3bc6857eb7d0db4b70ae83545621dc1488d42",
+      "language": "Python",
+      "at": "2026-11-28T16:56:03Z"
+    },
+    {
+      "id": "5e5f0471ff7e",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Ask for a language on first launch and serve every string in Hindi or English",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/5e5f0471ff7e55058092a000cc94ab111fce5dec",
+      "language": "Python",
+      "at": "2026-11-28T14:09:07Z"
+    },
+    {
+      "id": "3a4ac4e95df3",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Manage the schema with Alembic migrations and seed demo data on first boot",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/3a4ac4e95df3c4da20ca16002c02e1a93e4f34d9",
+      "language": "Python",
+      "at": "2026-11-28T13:58:24Z"
+    },
     {
       "id": "9a4ddb84d43f",
       "visibility": "public",
@@ -70,6 +210,16 @@
       "url": "https://github.com/yashdagar/sahayak/commit/0e95015529d62cdafc96f5fbae90e456584df395",
       "language": "Python",
       "at": "2026-11-28T12:05:28Z"
+    },
+    {
+      "id": "dc6632a495da",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Talk to Sahayak on the home screen, resume the open conversation, and stop when the server is gone",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/dc6632a495dafb0d821e0252ea2ab85fae3a06aa",
+      "language": "Python",
+      "at": "2026-11-28T11:21:47Z"
     },
     {
       "id": "92cafd6c748d",
@@ -1843,160 +1993,10 @@
       "url": "https://github.com/yashdagar/portfolio-3d/commit/621fcfbca2a985d997c54387886f44f2f728b4cd",
       "language": "TypeScript",
       "at": "2026-10-30T08:19:11Z"
-    },
-    {
-      "id": "b7e80cb091bf",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(api): rate limit through Redis with in-memory fallback",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/b7e80cb091bfda52657b87a3b58adec208b979f2",
-      "language": "Go",
-      "at": "2026-10-30T03:10:55Z"
-    },
-    {
-      "id": "b7e80cb091bf",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "feat(api): rate limit through Redis with in-memory fallback",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/b7e80cb091bfda52657b87a3b58adec208b979f2",
-      "language": "Go",
-      "at": "2026-10-30T03:10:55Z"
-    },
-    {
-      "id": "b7e80cb091bf",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(api): rate limit through Redis with in-memory fallback",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/b7e80cb091bfda52657b87a3b58adec208b979f2",
-      "language": "Go",
-      "at": "2026-10-30T03:10:55Z"
-    },
-    {
-      "id": "861b3e41d8a1",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(ratelimit): add Redis fixed window limiter that fails open",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/861b3e41d8a1c6666432079a887cda4baad22866",
-      "language": "Go",
-      "at": "2026-10-30T03:01:37Z"
-    },
-    {
-      "id": "861b3e41d8a1",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "feat(ratelimit): add Redis fixed window limiter that fails open",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/861b3e41d8a1c6666432079a887cda4baad22866",
-      "language": "Go",
-      "at": "2026-10-30T03:01:37Z"
-    },
-    {
-      "id": "861b3e41d8a1",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(ratelimit): add Redis fixed window limiter that fails open",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/861b3e41d8a1c6666432079a887cda4baad22866",
-      "language": "Go",
-      "at": "2026-10-30T03:01:37Z"
-    },
-    {
-      "id": "e56fc2a5800b",
-      "visibility": "public",
-      "kind": "fix",
-      "message": "fix(httpx): log JSON encode errors in WriteJSON",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/e56fc2a5800b3aff0bea58ccac7b0ed6c5dc4ad9",
-      "language": "Go",
-      "at": "2026-10-30T00:27:34Z"
-    },
-    {
-      "id": "e56fc2a5800b",
-      "visibility": "personal",
-      "kind": "fix",
-      "message": "fix(httpx): log JSON encode errors in WriteJSON",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/e56fc2a5800b3aff0bea58ccac7b0ed6c5dc4ad9",
-      "language": "Go",
-      "at": "2026-10-30T00:27:34Z"
-    },
-    {
-      "id": "e56fc2a5800b",
-      "visibility": "public",
-      "kind": "fix",
-      "message": "fix(httpx): log JSON encode errors in WriteJSON",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/e56fc2a5800b3aff0bea58ccac7b0ed6c5dc4ad9",
-      "language": "Go",
-      "at": "2026-10-30T00:27:34Z"
-    },
-    {
-      "id": "af43e996220d",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Link the live site from the README",
-      "repo": "yashdagar/portfolio-desk",
-      "url": "https://github.com/yashdagar/portfolio-desk/commit/af43e996220dba1aea63da12c21c9f78cac3bc4c",
-      "language": "TypeScript",
-      "at": "2026-10-30T00:01:37Z"
-    },
-    {
-      "id": "5512fbb715e0",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Keep the Spotify token out of the stale-while-revalidate cache",
-      "repo": "yashdagar/portfolio-desk",
-      "url": "https://github.com/yashdagar/portfolio-desk/commit/5512fbb715e024f63e278bfc01d704ee0d0e07ec",
-      "language": "TypeScript",
-      "at": "2026-10-30T00:01:37Z"
-    },
-    {
-      "id": "113c052ff5d8",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(api): serve /healthz behind the rate limiter",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/113c052ff5d8780cf3c2b4e437dc86baddfcc8dd",
-      "language": "Go",
-      "at": "2026-10-29T23:20:00Z"
-    },
-    {
-      "id": "113c052ff5d8",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "feat(api): serve /healthz behind the rate limiter",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/113c052ff5d8780cf3c2b4e437dc86baddfcc8dd",
-      "language": "Go",
-      "at": "2026-10-29T23:20:00Z"
-    },
-    {
-      "id": "113c052ff5d8",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(api): serve /healthz behind the rate limiter",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/113c052ff5d8780cf3c2b4e437dc86baddfcc8dd",
-      "language": "Go",
-      "at": "2026-10-29T23:20:00Z"
-    },
-    {
-      "id": "e0b301bfd194",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(httpx): add rate limit middleware that returns 429",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/e0b301bfd1948c7626b7636211e55159e9b383ab",
-      "language": "Go",
-      "at": "2026-10-29T23:15:00Z"
     }
   ],
   "totals": {
-    "year": 629,
+    "year": 644,
     "streak": 2
   }
 }
