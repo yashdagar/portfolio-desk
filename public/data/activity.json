@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T02:36:00.626Z",
+  "generatedAt": "2026-11-29T10:56:34.139Z",
   "commits": [
     {
       "id": "eb8e864a8cb6",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Load CanvasKit from the site instead of gstatic",
       "repo": "yashdagar/sahayak",
@@ -13,7 +13,7 @@
     },
     {
       "id": "710fac93d023",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Deploy the backend to Azure and Render after each image build",
       "repo": "yashdagar/sahayak",
@@ -23,7 +23,7 @@
     },
     {
       "id": "ee9d77a0ae93",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Store the four in-scope schemes in the database",
       "repo": "yashdagar/sahayak",
@@ -33,7 +33,7 @@
     },
     {
       "id": "2d5728ece744",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Run CI jobs only for the code a change touches",
       "repo": "yashdagar/sahayak",
@@ -43,7 +43,7 @@
     },
     {
       "id": "764de4b9185d",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Send the website's API calls to Azure",
       "repo": "yashdagar/sahayak",
@@ -53,7 +53,7 @@
     },
     {
       "id": "046eaa22175d",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Run turns on Groq and Gemini and read the name back",
       "repo": "yashdagar/sahayak",
@@ -63,7 +63,7 @@
     },
     {
       "id": "a5b55cb3a0f4",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Publish the backend image to GHCR on every merge to main",
       "repo": "yashdagar/sahayak",
@@ -73,7 +73,7 @@
     },
     {
       "id": "75e3d0e07e31",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Forward the Netlify site's /api to the Render backend",
       "repo": "yashdagar/sahayak",
@@ -83,7 +83,7 @@
     },
     {
       "id": "1ec0aadaa98f",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Configure Groq and Gemini instead of OpenAI",
       "repo": "yashdagar/sahayak",
@@ -93,7 +93,7 @@
     },
     {
       "id": "af4a3ec40b64",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Show the OTP on screen in the hosted demo and let the app resume the open conversation",
       "repo": "yashdagar/sahayak",
@@ -103,7 +103,7 @@
     },
     {
       "id": "c135e7baf7f7",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Redraw every Lottie scene as a detailed isometric illustration and layer the voice wave",
       "repo": "yashdagar/sahayak",
@@ -113,7 +113,7 @@
     },
     {
       "id": "e1871fecc084",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Use Neon for Postgres and accept its connection string",
       "repo": "yashdagar/sahayak",
@@ -123,7 +123,7 @@
     },
     {
       "id": "66a3bc6857eb",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "feat",
       "message": "Add hand-written Lottie animations to the splash, language, voice and offline states",
       "repo": "yashdagar/sahayak",
@@ -133,7 +133,7 @@
     },
     {
       "id": "5e5f0471ff7e",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Ask for a language on first launch and serve every string in Hindi or English",
       "repo": "yashdagar/sahayak",
@@ -143,7 +143,7 @@
     },
     {
       "id": "3a4ac4e95df3",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Manage the schema with Alembic migrations and seed demo data on first boot",
       "repo": "yashdagar/sahayak",
@@ -153,7 +153,7 @@
     },
     {
       "id": "9a4ddb84d43f",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Serve the web build from Netlify with the same headers as nginx",
       "repo": "yashdagar/sahayak",
@@ -163,7 +163,7 @@
     },
     {
       "id": "3e7378db0fdf",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Merge main into feat/form-catalog",
       "repo": "yashdagar/sahayak",
@@ -173,7 +173,7 @@
     },
     {
       "id": "fd841e55d1e5",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Write down how to contribute and run CI's checks locally",
       "repo": "yashdagar/sahayak",
@@ -183,7 +183,7 @@
     },
     {
       "id": "bc520ea1f907",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Describe forms as data and plan for accounts that act for many people",
       "repo": "yashdagar/sahayak",
@@ -193,7 +193,7 @@
     },
     {
       "id": "4606132f2df0",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Keep sessions and rate limits in Redis, require idempotency keys, log every request",
       "repo": "yashdagar/sahayak",
@@ -203,7 +203,7 @@
     },
     {
       "id": "0da87f52c53f",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "feat",
       "message": "Add the agent skeleton and drop the rule-based parser",
       "repo": "yashdagar/sahayak",
@@ -213,7 +213,7 @@
     },
     {
       "id": "0e95015529d6",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Fill scheme forms from the confirmed profile and submit only after consent and OTP",
       "repo": "yashdagar/sahayak",
@@ -223,7 +223,7 @@
     },
     {
       "id": "dc6632a495da",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Talk to Sahayak on the home screen, resume the open conversation, and stop when the server is gone",
       "repo": "yashdagar/sahayak",
@@ -233,7 +233,7 @@
     },
     {
       "id": "92cafd6c748d",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Understand Hindi and Hinglish answers and confirm each fact before using it",
       "repo": "yashdagar/sahayak",
@@ -243,7 +243,7 @@
     },
     {
       "id": "68e60a7909d0",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Let people speak by holding one button, and say why when a turn is cut",
       "repo": "yashdagar/sahayak",
@@ -253,7 +253,7 @@
     },
     {
       "id": "4a0d41e5799e",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Decide scheme eligibility with fixed rules, never an AI guess",
       "repo": "yashdagar/sahayak",
@@ -263,7 +263,7 @@
     },
     {
       "id": "7328abfa51f0",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "fix",
       "message": "Fix const overlay so the app compiles",
       "repo": "yashdagar/sahayak",
@@ -273,7 +273,7 @@
     },
     {
       "id": "649fda9d4eba",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Keep the connectivity banner readable on wide screens",
       "repo": "yashdagar/sahayak",
@@ -283,7 +283,7 @@
     },
     {
       "id": "6bcde4f77bc1",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Show the user when the internet drops and when it comes back",
       "repo": "yashdagar/sahayak",
@@ -293,7 +293,7 @@
     },
     {
       "id": "0503cce931f0",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Set up Sahayak: FastAPI auth, Flutter app, Docker Compose and CI",
       "repo": "yashdagar/sahayak",
