@@ -1,6 +1,386 @@
 {
-  "generatedAt": "2026-11-29T10:56:34.139Z",
+  "generatedAt": "2026-11-29T18:57:45.912Z",
   "commits": [
+    {
+      "id": "7e243176e456",
+      "visibility": "personal",
+      "kind": "docs",
+      "message": "docs: rich README, design system and screens guide (#48)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/7e243176e4567aaa51e57462c95be2d9d651bfb1",
+      "language": "Python",
+      "at": "2026-11-29T18:48:04Z"
+    },
+    {
+      "id": "70c8768e375b",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(agents): refuse pressure to send and test the global edge cases",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/70c8768e375b00eecf6d5cb0187313ea0652de6c",
+      "language": "Python",
+      "at": "2026-11-29T18:33:55Z"
+    },
+    {
+      "id": "69fcdd0f6371",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(rules): rank ration card exclusions and inclusions, cap widow age by config",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/69fcdd0f637106641ac037681f744b55272bb1e8",
+      "language": "Python",
+      "at": "2026-11-29T18:29:58Z"
+    },
+    {
+      "id": "3913b5f11d26",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(data): add details, households and who an application is for",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/3913b5f11d26863986d06fa010128f63d56d6046",
+      "language": "Python",
+      "at": "2026-11-29T18:26:24Z"
+    },
+    {
+      "id": "cb0d86d4bb67",
+      "visibility": "personal",
+      "kind": "docs",
+      "message": "docs: report on government portals and APIs for the scheme adapters",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/cb0d86d4bb671da73da8601e026bc4af9b50c93d",
+      "language": "Python",
+      "at": "2026-11-29T18:24:35Z"
+    },
+    {
+      "id": "5d2d8611c4ed",
+      "visibility": "personal",
+      "kind": "docs",
+      "message": "docs: write down the events and endpoints the app builds against",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/5d2d8611c4edf4b2286b96d1aaf248a5af63e5f9",
+      "language": "Python",
+      "at": "2026-11-29T18:20:53Z"
+    },
+    {
+      "id": "4c88660209fd",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): own icon set, compact voice notice, tidier rows",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/4c88660209fd7eb481d3756b009f7587b1ee1563",
+      "language": "Python",
+      "at": "2026-11-29T17:48:50Z"
+    },
+    {
+      "id": "629289080c0b",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): animate the new screens",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/629289080c0b2e0d9c1bb265d2d01593241b6740",
+      "language": "Python",
+      "at": "2026-11-29T17:48:50Z"
+    },
+    {
+      "id": "26abfe0b3589",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): add application, receipt, my applications, schemes and profile screens",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/26abfe0b35892b8f1be17837ca080fc694b541bd",
+      "language": "Python",
+      "at": "2026-11-29T15:23:38Z"
+    },
+    {
+      "id": "38413060149a",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(forms): list a person's applications and return the id with each change",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/38413060149a820e75953d9cefe2706a750950d4",
+      "language": "Python",
+      "at": "2026-11-29T15:23:38Z"
+    },
+    {
+      "id": "e7eb18565c14",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(app): stop dropping answers that repeat the question's words",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/e7eb18565c14340ca20aaf9f4576c0a955efafb2",
+      "language": "Python",
+      "at": "2026-11-29T13:22:04Z"
+    },
+    {
+      "id": "75bf86ac7712",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): say aloud when nothing was heard or the mic was closed",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/75bf86ac7712dfb595a2a27e2896dce4fee39382",
+      "language": "Python",
+      "at": "2026-11-29T12:43:58Z"
+    },
+    {
+      "id": "d9cfb2c45948",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(agents): accept a yes said in other words, like \"that's right\"",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/d9cfb2c459482cce67a97f497e4ba725101a6e5d",
+      "language": "Python",
+      "at": "2026-11-29T12:41:22Z"
+    },
+    {
+      "id": "c5eac826a59e",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(agents): take every fact in one go and do not re-confirm a yes/no answer",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/c5eac826a59eb0cccfb7428ee585d34478b14a5f",
+      "language": "Python",
+      "at": "2026-11-29T12:41:22Z"
+    },
+    {
+      "id": "e1304718bb91",
+      "visibility": "personal",
+      "kind": "docs",
+      "message": "docs: document the SMTP settings for the password reset email",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/e1304718bb915b9ec7e176f64c7435cb6c61b42f",
+      "language": "Python",
+      "at": "2026-11-29T12:38:02Z"
+    },
+    {
+      "id": "5dbe7cb8569a",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(auth): reset a forgotten password by voice and email link",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/5dbe7cb8569aada2043017c871555f5f50381866",
+      "language": "Python",
+      "at": "2026-11-29T12:37:50Z"
+    },
+    {
+      "id": "13c0b2efe256",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): press any on-screen button by voice",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/13c0b2efe256922a8a1b42a0c5bbf208920bc950",
+      "language": "Python",
+      "at": "2026-11-29T12:37:44Z"
+    },
+    {
+      "id": "41fff3532e51",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): choose the language by voice, and keep welcome listening after a tap",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/41fff3532e517ae387b1dcd522ba1d95cf37a88c",
+      "language": "Python",
+      "at": "2026-11-29T12:36:33Z"
+    },
+    {
+      "id": "c64981fbba42",
+      "visibility": "personal",
+      "kind": "test",
+      "message": "test(config): type the settings override so mypy passes on tests",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/c64981fbba421c8765c451a2ef44a2c5717bf132",
+      "language": "Python",
+      "at": "2026-11-29T11:38:46Z"
+    },
+    {
+      "id": "851448ae46b9",
+      "visibility": "personal",
+      "kind": "refactor",
+      "message": "refactor(forms): remove the OTP step so agreeing to the form submits it",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/851448ae46b9c10db221da44e0343a0fdd52142d",
+      "language": "Python",
+      "at": "2026-11-29T11:35:45Z"
+    },
+    {
+      "id": "d0cd6f42a21c",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(agents): hint sava amounts correctly and treat an English no as no",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/d0cd6f42a21ce346a752feef9c1c34edab82b160",
+      "language": "Python",
+      "at": "2026-11-29T11:32:30Z"
+    },
+    {
+      "id": "4ae22b8bb8ab",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(app): save a made password in the browser and use it to log in",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/4ae22b8bb8ab152b8cb1ca92540d18e7ff02715c",
+      "language": "Python",
+      "at": "2026-11-29T11:28:30Z"
+    },
+    {
+      "id": "cb01cd95dd26",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(app): make word passwords harder to guess and parse spoken answers more strictly",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/cb01cd95dd26e150cac059749b48ff6b3804f3b9",
+      "language": "Python",
+      "at": "2026-11-29T11:28:26Z"
+    },
+    {
+      "id": "02e15bc26924",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(app): share one token refresh between callers that hit a 401 together",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/02e15bc269241b924b8f3aaa862a8c24b805bc09",
+      "language": "Python",
+      "at": "2026-11-29T11:27:36Z"
+    },
+    {
+      "id": "1ec3ee491898",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(speech): cap anonymous spending and bound the speech cache",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/1ec3ee491898e7bf26f02cf590bda75f170a493a",
+      "language": "Python",
+      "at": "2026-11-29T11:12:23Z"
+    },
+    {
+      "id": "ee323e4deba3",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(dialog): run turns on one conversation one at a time",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/ee323e4deba3fe7f416c9b3ed51eff4a6defee19",
+      "language": "Python",
+      "at": "2026-11-29T11:12:22Z"
+    },
+    {
+      "id": "48c7a93e810d",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(config): refuse to start in production without a strong JWT secret",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/48c7a93e810dd156c89e7546f477860f4bf0e33d",
+      "language": "Python",
+      "at": "2026-11-29T11:12:22Z"
+    },
+    {
+      "id": "8b7d7bdeb195",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): log in by voice, and pick sign-up or login by voice on welcome",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/8b7d7bdeb195348a526b0ca5e8e0b33bdf12db8c",
+      "language": "Python",
+      "at": "2026-11-29T11:03:12Z"
+    },
+    {
+      "id": "c5cc46650cf8",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): sign up by voice with a password made of spoken words",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/c5cc46650cf8b82d3032d9ab56c0abe9c4d2c96f",
+      "language": "Python",
+      "at": "2026-11-29T10:55:04Z"
+    },
+    {
+      "id": "5d7196cfc37d",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(auth): understand start, language and login replies, and name and email together",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/5d7196cfc37d7c4633cd5b2af529ff4469e5f7aa",
+      "language": "Python",
+      "at": "2026-11-29T10:55:04Z"
+    },
+    {
+      "id": "db1caf436648",
+      "visibility": "personal",
+      "kind": "test",
+      "message": "test: keep only the tests that guard what review cannot",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/db1caf4366482a800c9c170f02de7561fadc954e",
+      "language": "Python",
+      "at": "2026-11-29T10:32:19Z"
+    },
+    {
+      "id": "a3bcdbc62107",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): show details as done rows with change, and choices as cards",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/a3bcdbc62107537cbaeaf7b73e92b7878a8ae1e4",
+      "language": "Python",
+      "at": "2026-11-29T10:29:03Z"
+    },
+    {
+      "id": "8de3ad59ab4f",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(agents): list the account's people, take taps and changes, answer scheme questions",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/8de3ad59ab4fe7bb8f7414da55eeaff1dd47bb04",
+      "language": "Python",
+      "at": "2026-11-29T10:26:05Z"
+    },
+    {
+      "id": "e01db0ed4da0",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Carry the voice, understanding and Sarvam work onto main after #35",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/e01db0ed4da0cfd470079e4343e4d3f5d2fc9a3c",
+      "language": "Python",
+      "at": "2026-11-29T10:14:31Z"
+    },
+    {
+      "id": "1bfeb9256104",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): keep the screen to the question and speak problems aloud",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/1bfeb9256104e2dfebde8d6400bd2ce460eec966",
+      "language": "Python",
+      "at": "2026-11-28T23:38:13Z"
+    },
+    {
+      "id": "e179fb63c455",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): talk hands-free after one tap",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/e179fb63c455fb62c5895660af41f41fe2c4f078",
+      "language": "Python",
+      "at": "2026-11-28T23:33:22Z"
+    },
+    {
+      "id": "57f715e718e0",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(app): show village/town buttons for the area_type key",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/57f715e718e02b5698436377e71934295366c4b8",
+      "language": "Python",
+      "at": "2026-11-28T22:59:00Z"
+    },
+    {
+      "id": "1e5e5cbd9624",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): collect details one step at a time",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/1e5e5cbd9624d85b189c8c1372fdbae8adfdabe4",
+      "language": "Python",
+      "at": "2026-11-28T22:56:22Z"
+    },
     {
       "id": "eb8e864a8cb6",
       "visibility": "personal",
@@ -1613,390 +1993,10 @@
       "url": "https://github.com/yashdagar/zomato-prep-work/commit/b69f38315f93f1c0f67851ee03a3bb038005906d",
       "language": "Go",
       "at": "2026-11-04T02:49:20Z"
-    },
-    {
-      "id": "aa7ea673825f",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add the tech-debt label to the PR conventions",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/aa7ea673825f21c8373dd5732a2293f92871ee60",
-      "language": "TypeScript",
-      "at": "2026-11-04T02:49:18Z"
-    },
-    {
-      "id": "d4b7cb631822",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "Add pull request template, conventions and a check workflow",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/d4b7cb631822022cf1c45c148f3d36ab32597ca8",
-      "language": "Go",
-      "at": "2026-11-04T02:37:48Z"
-    },
-    {
-      "id": "d4b7cb631822",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add pull request template, conventions and a check workflow",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/d4b7cb631822022cf1c45c148f3d36ab32597ca8",
-      "language": "Go",
-      "at": "2026-11-04T02:37:48Z"
-    },
-    {
-      "id": "1dad7b1f16ca",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add pull request template, conventions and a check workflow",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/1dad7b1f16cad4faeb656164a6d7b0cb576c3311",
-      "language": "TypeScript",
-      "at": "2026-11-04T02:37:46Z"
-    },
-    {
-      "id": "92ef36fbc16a",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Point the Week 6 B3 tests at internal/httpxtest",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/92ef36fbc16acffcf9d41574abc320a21a1026ec",
-      "language": "TypeScript",
-      "at": "2026-11-04T02:28:36Z"
-    },
-    {
-      "id": "93accd07bbd1",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Remove leaked Week 5 solution code and keep the Week 6 httpx test out of lint",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/93accd07bbd1d16c4263032ba0c5aa0efcd68ae3",
-      "language": "Go",
-      "at": "2026-11-04T02:25:01Z"
-    },
-    {
-      "id": "93accd07bbd1",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Remove leaked Week 5 solution code and keep the Week 6 httpx test out of lint",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/93accd07bbd1d16c4263032ba0c5aa0efcd68ae3",
-      "language": "Go",
-      "at": "2026-11-04T02:25:01Z"
-    },
-    {
-      "id": "e4c6c3d8f4d5",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add Weeks 5 to 8 and open the whole course to read without an account",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/e4c6c3d8f4d545dc01f854550648158822af117c",
-      "language": "TypeScript",
-      "at": "2026-11-04T02:02:31Z"
-    },
-    {
-      "id": "64d506e0d260",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Polish course UI: centred FAQ icons, dark module cards",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/64d506e0d260f9d293745af5318528ced6b5f0c4",
-      "language": "TypeScript",
-      "at": "2026-11-03T12:06:24Z"
-    },
-    {
-      "id": "b420cae47098",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Redesign course landing page, add resizable lesson panels and overview action bar",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/b420cae47098779aff3eda83b0123a2886517c42",
-      "language": "TypeScript",
-      "at": "2026-11-02T22:00:29Z"
-    },
-    {
-      "id": "41ee833a109a",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Link the required concepts on four optional pages",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/41ee833a109a0066f752c6e66ce64fc456b21988",
-      "language": "TypeScript",
-      "at": "2026-11-02T09:38:39Z"
-    },
-    {
-      "id": "4d54689582a3",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test: add build-tagged tests for the optional extras",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/4d54689582a332b34579a614b1eab0ceb6922cb0",
-      "language": "Go",
-      "at": "2026-11-02T09:35:03Z"
-    },
-    {
-      "id": "4d54689582a3",
-      "visibility": "personal",
-      "kind": "test",
-      "message": "test: add build-tagged tests for the optional extras",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/4d54689582a332b34579a614b1eab0ceb6922cb0",
-      "language": "Go",
-      "at": "2026-11-02T09:35:03Z"
-    },
-    {
-      "id": "4d54689582a3",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test: add build-tagged tests for the optional extras",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/4d54689582a332b34579a614b1eab0ceb6922cb0",
-      "language": "Go",
-      "at": "2026-11-02T09:35:03Z"
-    },
-    {
-      "id": "b8ee6326a1ff",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add optional extensions to Week 3: refresh reuse detection, multi-relay outbox, login rate limit",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/b8ee6326a1ffd5298b2f55d1965929dff46cf2ba",
-      "language": "TypeScript",
-      "at": "2026-11-02T09:34:54Z"
-    },
-    {
-      "id": "08c6d73b1b84",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test: add build-tagged tests for the optional extras",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/08c6d73b1b84776cd78cb87cdb0080e793711611",
-      "language": "Go",
-      "at": "2026-11-02T07:51:52Z"
-    },
-    {
-      "id": "08c6d73b1b84",
-      "visibility": "personal",
-      "kind": "test",
-      "message": "test: add build-tagged tests for the optional extras",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/08c6d73b1b84776cd78cb87cdb0080e793711611",
-      "language": "Go",
-      "at": "2026-11-02T07:51:52Z"
-    },
-    {
-      "id": "08c6d73b1b84",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test: add build-tagged tests for the optional extras",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/08c6d73b1b84776cd78cb87cdb0080e793711611",
-      "language": "Go",
-      "at": "2026-11-02T07:51:52Z"
-    },
-    {
-      "id": "9abe803a82e2",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test: add build-tagged tests for the optional extras",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/9abe803a82e2297a778aed744024e2b4c90335e0",
-      "language": "Go",
-      "at": "2026-11-02T07:51:50Z"
-    },
-    {
-      "id": "9abe803a82e2",
-      "visibility": "personal",
-      "kind": "test",
-      "message": "test: add build-tagged tests for the optional extras",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/9abe803a82e2297a778aed744024e2b4c90335e0",
-      "language": "Go",
-      "at": "2026-11-02T07:51:50Z"
-    },
-    {
-      "id": "9abe803a82e2",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test: add build-tagged tests for the optional extras",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/9abe803a82e2297a778aed744024e2b4c90335e0",
-      "language": "Go",
-      "at": "2026-11-02T07:51:50Z"
-    },
-    {
-      "id": "e9d0e47edf57",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add capacity lessons and optional extensions to Weeks 2 to 4",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/e9d0e47edf57bf53896e980036bcdf10656d7631",
-      "language": "TypeScript",
-      "at": "2026-11-02T07:51:47Z"
-    },
-    {
-      "id": "a35e84b9079a",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Redesign the course landing page and overview, and drop eyebrow headlines",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/a35e84b9079a6e68094e89d7bfb85872fd9afce7",
-      "language": "TypeScript",
-      "at": "2026-11-02T07:51:47Z"
-    },
-    {
-      "id": "6d055ec174fc",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Course UX overhaul, quizzes, capacity lesson and optional Week 1 exercises",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/6d055ec174fcd51e014351762e0afd1eb2fcd81e",
-      "language": "TypeScript",
-      "at": "2026-11-02T03:45:43Z"
-    },
-    {
-      "id": "7d38e58af2cd",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Give the course its own metadata, share image, icons and manifest",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/7d38e58af2cd3cd8b9cceb23752a42c7f9ca66f8",
-      "language": "TypeScript",
-      "at": "2026-11-02T03:45:42Z"
-    },
-    {
-      "id": "1a570d14d153",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test(w1): add build-tagged tests for the optional rate limiter extras",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/1a570d14d1534e36c6b7299d2d794361b455d69c",
-      "language": "Go",
-      "at": "2026-11-02T03:45:42Z"
-    },
-    {
-      "id": "1a570d14d153",
-      "visibility": "personal",
-      "kind": "test",
-      "message": "test(w1): add build-tagged tests for the optional rate limiter extras",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/1a570d14d1534e36c6b7299d2d794361b455d69c",
-      "language": "Go",
-      "at": "2026-11-02T03:45:42Z"
-    },
-    {
-      "id": "1a570d14d153",
-      "visibility": "public",
-      "kind": "test",
-      "message": "test(w1): add build-tagged tests for the optional rate limiter extras",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/1a570d14d1534e36c6b7299d2d794361b455d69c",
-      "language": "Go",
-      "at": "2026-11-02T03:45:42Z"
-    },
-    {
-      "id": "bed950ba09e7",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Exempt DASH_PASSWORD from Netlify secrets scanning",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/bed950ba09e7da67fbf690b74963b5c82a3e0964",
-      "language": "TypeScript",
-      "at": "2026-11-02T00:22:51Z"
-    },
-    {
-      "id": "a58518ffcf23",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Exempt the public Supabase keys from Netlify secrets scanning",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/a58518ffcf23074dc090d3371a06fbc6085d1ce4",
-      "language": "TypeScript",
-      "at": "2026-11-02T00:15:20Z"
-    },
-    {
-      "id": "6559e2d69a4c",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Keep the course pages working when the Supabase key is not set",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/6559e2d69a4c3ea2dac088f4c1328cd2236e4bc6",
-      "language": "TypeScript",
-      "at": "2026-11-01T23:54:24Z"
-    },
-    {
-      "id": "4805703de1f8",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Turn the Zomato prep into a login-gated course with a full Week 1",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/4805703de1f8cca636f0eb9e19282da7cb0fee93",
-      "language": "TypeScript",
-      "at": "2026-11-01T23:48:12Z"
-    },
-    {
-      "id": "3d8828cda388",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Publish Zomato weeks 3 and 4",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/3d8828cda3883d0657c975c4519abfd0360d46a5",
-      "language": "TypeScript",
-      "at": "2026-10-31T16:38:06Z"
-    },
-    {
-      "id": "3bd59a6f7cf7",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Publish Zomato week 2 modules 6 and 7: open hours and integration tests",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/3bd59a6f7cf7086c81ea01020f6736994be70bdd",
-      "language": "TypeScript",
-      "at": "2026-10-31T15:11:52Z"
-    },
-    {
-      "id": "d41ba575e681",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Publish Zomato week 2 module 5: errors and the menu configurator",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/d41ba575e6814af3510f5afa72715fabcc6eaa1c",
-      "language": "TypeScript",
-      "at": "2026-10-30T18:45:21Z"
-    },
-    {
-      "id": "8d3c10f5bd0f",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Publish Zomato week 2 module 4: N+1 queries and the menu endpoint",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/8d3c10f5bd0f1add1b89ae37ce60e31e31e33d76",
-      "language": "TypeScript",
-      "at": "2026-10-30T18:39:47Z"
-    },
-    {
-      "id": "29b37ce37d23",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Publish Zomato week 2 module 3: JSON handlers and keyset pagination",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/29b37ce37d23b7c8688989cac831a1a73052ff04",
-      "language": "TypeScript",
-      "at": "2026-10-30T18:35:17Z"
-    },
-    {
-      "id": "5f291fe887ad",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Publish Zomato week 2 module 2 and add a module completion card",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/5f291fe887ad46a453e8655a74e430a389a0aa58",
-      "language": "TypeScript",
-      "at": "2026-10-30T17:51:04Z"
     }
   ],
   "totals": {
-    "year": 645,
-    "streak": 2
+    "year": 683,
+    "streak": 3
   }
 }
