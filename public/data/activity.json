@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-11-28T21:28:09.590Z",
+  "generatedAt": "2026-11-29T02:36:00.626Z",
   "commits": [
+    {
+      "id": "eb8e864a8cb6",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Load CanvasKit from the site instead of gstatic",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/eb8e864a8cb6801b856eb854e05c556facafdbd7",
+      "language": "Python",
+      "at": "2026-11-28T22:24:06Z"
+    },
     {
       "id": "710fac93d023",
       "visibility": "public",
@@ -1983,20 +1993,10 @@
       "url": "https://github.com/yashdagar/portfolio-3d/commit/5f291fe887ad46a453e8655a74e430a389a0aa58",
       "language": "TypeScript",
       "at": "2026-10-30T17:51:04Z"
-    },
-    {
-      "id": "621fcfbca2a9",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Turn Zomato week 2 into a course with lessons, exercises and concept guides",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/621fcfbca2a985d997c54387886f44f2f728b4cd",
-      "language": "TypeScript",
-      "at": "2026-10-30T08:19:11Z"
     }
   ],
   "totals": {
-    "year": 644,
+    "year": 645,
     "streak": 2
   }
 }
