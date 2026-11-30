@@ -1,6 +1,206 @@
 {
-  "generatedAt": "2026-11-29T18:57:45.912Z",
+  "generatedAt": "2026-11-30T01:03:03.630Z",
   "commits": [
+    {
+      "id": "af79559aa43e",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(infra): landing page at root, app under /app/ (#67)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/af79559aa43ea3ac5c16fe0d98e0f296694947d9",
+      "language": "Python",
+      "at": "2026-11-30T01:00:29Z"
+    },
+    {
+      "id": "388c6f7d9213",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(documents): ask for age certificate and signed affidavit for pensions",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/388c6f7d9213772d5e5ac8e284cb62cfa87660f9",
+      "language": "Python",
+      "at": "2026-11-30T00:35:01Z"
+    },
+    {
+      "id": "7ac0f93fcda7",
+      "visibility": "personal",
+      "kind": "test",
+      "message": "test(agents): 100-row LLM eval set and runner (#64)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/7ac0f93fcda7047fcf57041d1d74e40e02341e0f",
+      "language": "Python",
+      "at": "2026-11-30T00:14:21Z"
+    },
+    {
+      "id": "2975812d72a7",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): voice-down message, printed form card, faster typing nudge (#63)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/2975812d72a7e526458e3ad87f1ae1b879493107",
+      "language": "Python",
+      "at": "2026-11-30T00:09:07Z"
+    },
+    {
+      "id": "917c1d3fb3a3",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(dialog): answer and question as separate paragraphs (#62)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/917c1d3fb3a3c099b258a1414c7528b774c2783e",
+      "language": "Python",
+      "at": "2026-11-29T23:57:45Z"
+    },
+    {
+      "id": "848369988d09",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): take a photo or choose a file for each paper",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/848369988d09512d023c471c93eb8b26015db8a4",
+      "language": "Python",
+      "at": "2026-11-29T23:39:01Z"
+    },
+    {
+      "id": "aff41fd8d4b5",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): document frame and captcha picture in the chat (#60)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/aff41fd8d4b5b58d78a02cca211cf391297d9767",
+      "language": "Python",
+      "at": "2026-11-29T23:32:28Z"
+    },
+    {
+      "id": "b6f3c90a1f0a",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(memory): remember what a person applied for with Mem0, only with a key",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/b6f3c90a1f0aaab38039e492a5d21f97fd74a37f",
+      "language": "Python",
+      "at": "2026-11-29T23:17:23Z"
+    },
+    {
+      "id": "d3f358485965",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(documents): ask for every paper before the form and read the uploads",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/d3f3584859651a8d2b7a53734dde0251dd1f5f0c",
+      "language": "Python",
+      "at": "2026-11-29T23:15:34Z"
+    },
+    {
+      "id": "8488fbdd246e",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(portal): file through the portal's own form with a CAPTCHA the person types",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/8488fbdd246e48c8357650b23ced603466c483fc",
+      "language": "Python",
+      "at": "2026-11-29T23:10:25Z"
+    },
+    {
+      "id": "8ff4ee888f99",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): complaint letters for submitted applications (#58)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/8ff4ee888f99828beac21b5acaec247f9712ecef",
+      "language": "Python",
+      "at": "2026-11-29T23:08:49Z"
+    },
+    {
+      "id": "aa9592c28709",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(mockgov): add simulated government portals laid out like the real ones",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/aa9592c28709ba0c37469fe3505a912d8f9e6e75",
+      "language": "Python",
+      "at": "2026-11-29T23:06:13Z"
+    },
+    {
+      "id": "190f70c5faa7",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): switch the typed input by what Sahayak asks (#53)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/190f70c5faa7dab900f6aab77b6e24399401f9e1",
+      "language": "Python",
+      "at": "2026-11-29T22:41:11Z"
+    },
+    {
+      "id": "8f6a1304f838",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(infra): strip quotes from settings and scan for secrets (#55)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/8f6a1304f838ecf7f6895028748286a0424469d0",
+      "language": "Python",
+      "at": "2026-11-29T22:33:43Z"
+    },
+    {
+      "id": "7a7f6c004f36",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(agents): answer pension details once, with an overview",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/7a7f6c004f3663e9dfc4b8136a8e29bf857ec5a1",
+      "language": "Python",
+      "at": "2026-11-29T22:07:13Z"
+    },
+    {
+      "id": "4bb351a2a86c",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): track an application and download its documents (#56)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/4bb351a2a86c50688ce722204cc7a8a52a3bfbf6",
+      "language": "Python",
+      "at": "2026-11-29T20:11:59Z"
+    },
+    {
+      "id": "2044aca3923e",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(site): SEO tags, share banners and an invite page (#52)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/2044aca3923e93940a3801cc9184da62d05f5360",
+      "language": "Python",
+      "at": "2026-11-29T19:23:10Z"
+    },
+    {
+      "id": "1378f4cdb4b7",
+      "visibility": "personal",
+      "kind": "test",
+      "message": "test(evals): add the made-up name, pressure and delete-everything utterances",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/1378f4cdb4b78f86c5b2cecd7e37f2e661112e7e",
+      "language": "Python",
+      "at": "2026-11-29T18:54:24Z"
+    },
+    {
+      "id": "098231344302",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(agents): refuse a name the person never said",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/0982313443024f1f8692fcfacd1c49cc2615c604",
+      "language": "Python",
+      "at": "2026-11-29T18:54:10Z"
+    },
+    {
+      "id": "2b297f32609b",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(documents): add an API Setu client for issued income certificates",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/2b297f32609b67c4b5aff59c263a8f7a2e3aa267",
+      "language": "Python",
+      "at": "2026-11-29T18:48:29Z"
+    },
     {
       "id": "7e243176e456",
       "visibility": "personal",
@@ -10,6 +210,56 @@
       "url": "https://github.com/yashdagar/sahayak/commit/7e243176e4567aaa51e57462c95be2d9d651bfb1",
       "language": "Python",
       "at": "2026-11-29T18:48:04Z"
+    },
+    {
+      "id": "8c90f8d2e4fc",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(agents): erase everything on 'sab mita do' after a yes",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/8c90f8d2e4fc9455bc175e7cce52d0b7931d29b9",
+      "language": "Python",
+      "at": "2026-11-29T18:47:38Z"
+    },
+    {
+      "id": "2bdf5ccc0fc6",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(portal): fall back to a printable form when the portal is unreachable",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/2bdf5ccc0fc6080fb468fd3a915714ecaa5ae12a",
+      "language": "Python",
+      "at": "2026-11-29T18:46:14Z"
+    },
+    {
+      "id": "99c30c1b24dc",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(knowledge): answer open scheme questions from per-scheme packs",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/99c30c1b24dc21c00d4254a408f64bd85c67fdc0",
+      "language": "Python",
+      "at": "2026-11-29T18:43:21Z"
+    },
+    {
+      "id": "4c5ce539c380",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(documents): read, classify and check documents, with a demo set and an upload endpoint",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/4c5ce539c3804e2373092f1d8f6bfc9f6cdd8c30",
+      "language": "Python",
+      "at": "2026-11-29T18:40:25Z"
+    },
+    {
+      "id": "a1115cf9b7b3",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(portal): add the portal adapter, mock timeline, status and document downloads",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/a1115cf9b7b34352b676b72c892a5df74b011806",
+      "language": "Python",
+      "at": "2026-11-29T18:37:27Z"
     },
     {
       "id": "70c8768e375b",
@@ -1743,260 +1993,10 @@
       "url": "https://github.com/yashdagar/zomato-prep-work/commit/0d57aa6259b1ab52d6d16334376fa09e4d094a73",
       "language": "Go",
       "at": "2026-11-04T23:00:06Z"
-    },
-    {
-      "id": "9b0336895dc0",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Redesign the course overview page",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/9b0336895dc0a5180cc73997abf9e24cad081d7b",
-      "language": "TypeScript",
-      "at": "2026-11-04T22:59:01Z"
-    },
-    {
-      "id": "37afd11f93b9",
-      "visibility": "personal",
-      "kind": "fix",
-      "message": "Fix the intermittent application error on course pages",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/37afd11f93b92f92cd541ef72d02e12e3d214ecc",
-      "language": "TypeScript",
-      "at": "2026-11-04T22:13:07Z"
-    },
-    {
-      "id": "fabbd070b1c0",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add a Report a bug dialog to the profile menu",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/fabbd070b1c0cf6b7f309bb199f01cde5f105686",
-      "language": "TypeScript",
-      "at": "2026-11-04T21:16:08Z"
-    },
-    {
-      "id": "eab07d97e4ed",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Start the course from the Week 1 overview instead of the first lesson",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/eab07d97e4edc3cb59b7bdb860c69245b89b5499",
-      "language": "TypeScript",
-      "at": "2026-11-04T12:37:19Z"
-    },
-    {
-      "id": "5119038e2550",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Share the section hash across the landing, overview and lesson pages",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/5119038e2550c9ed2a6c340b1d9e5a3b0ec72614",
-      "language": "TypeScript",
-      "at": "2026-11-04T12:37:19Z"
-    },
-    {
-      "id": "471673feaab9",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Remove the author name from the course and fix dark-theme card shadows",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/471673feaab92fa39bbd95eab34d21b5cc4628be",
-      "language": "TypeScript",
-      "at": "2026-11-04T12:14:15Z"
-    },
-    {
-      "id": "ecbb51e5e3f4",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Give the link preview banner and icons the dark course design",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/ecbb51e5e3f4fc718aa4fa5cb70678089b7101b0",
-      "language": "TypeScript",
-      "at": "2026-11-04T12:14:15Z"
-    },
-    {
-      "id": "4f70ddbf6905",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Keep the current lesson section in the URL hash",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/4f70ddbf6905d0b0fe2b04ea839ad099cdcf1fe1",
-      "language": "TypeScript",
-      "at": "2026-11-04T08:59:03Z"
-    },
-    {
-      "id": "9f9c7eedfa77",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Remove shortcut badges from the course header and reword the search placeholder",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/9f9c7eedfa772a276e575c2bd991774a40e18b39",
-      "language": "TypeScript",
-      "at": "2026-11-04T08:59:03Z"
-    },
-    {
-      "id": "c1ddff70ae0d",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Run only lint in CI so unsolved code does not fail it",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/c1ddff70ae0d9aaadb979951def7d5e5af4c2fde",
-      "language": "Go",
-      "at": "2026-11-04T06:52:18Z"
-    },
-    {
-      "id": "c1ddff70ae0d",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Run only lint in CI so unsolved code does not fail it",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/c1ddff70ae0d9aaadb979951def7d5e5af4c2fde",
-      "language": "Go",
-      "at": "2026-11-04T06:52:18Z"
-    },
-    {
-      "id": "b42216dda34a",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Remove the migrations that were committed by mistake",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/b42216dda34a7f7a013c5d7bf0ee581e0a20ad32",
-      "language": "Go",
-      "at": "2026-11-04T06:40:01Z"
-    },
-    {
-      "id": "b42216dda34a",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Remove the migrations that were committed by mistake",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/b42216dda34a7f7a013c5d7bf0ee581e0a20ad32",
-      "language": "Go",
-      "at": "2026-11-04T06:40:01Z"
-    },
-    {
-      "id": "ec62888fcc65",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "feat(db): add the restaurant and menu migrations",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/ec62888fcc65712c6fb90ed71c9569ef40f6e28c",
-      "language": "Go",
-      "at": "2026-11-04T06:39:44Z"
-    },
-    {
-      "id": "ec62888fcc65",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "feat(db): add the restaurant and menu migrations",
-      "repo": "yashdagar/zomato-prep-fork",
-      "url": "https://github.com/yashdagar/zomato-prep-fork/commit/ec62888fcc65712c6fb90ed71c9569ef40f6e28c",
-      "language": "Go",
-      "at": "2026-11-04T06:39:44Z"
-    },
-    {
-      "id": "8cca72bceaec",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Remove the unused enrolAction",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/8cca72bceaeca60e06d276b61745d1679a96f492",
-      "language": "TypeScript",
-      "at": "2026-11-04T03:05:47Z"
-    },
-    {
-      "id": "4139829e150c",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "Add the delete-merged-branches convention",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/4139829e150c4b91a4d429fd7dbf2a3d75009866",
-      "language": "Go",
-      "at": "2026-11-04T02:57:13Z"
-    },
-    {
-      "id": "4139829e150c",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add the delete-merged-branches convention",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/4139829e150c4b91a4d429fd7dbf2a3d75009866",
-      "language": "Go",
-      "at": "2026-11-04T02:57:13Z"
-    },
-    {
-      "id": "d235c9e503a3",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add the delete-merged-branches convention",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/d235c9e503a3a605474df40ce4f4f16494f57579",
-      "language": "TypeScript",
-      "at": "2026-11-04T02:57:11Z"
-    },
-    {
-      "id": "604bfeec4794",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Reword the flaky test hint",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/604bfeec47946e8cf804abd36cb856cfb300b9bd",
-      "language": "Go",
-      "at": "2026-11-04T02:51:53Z"
-    },
-    {
-      "id": "604bfeec4794",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Reword the flaky test hint",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/604bfeec47946e8cf804abd36cb856cfb300b9bd",
-      "language": "Go",
-      "at": "2026-11-04T02:51:53Z"
-    },
-    {
-      "id": "66a2aa20c023",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Expand the README with a quick start, curriculum, test conventions and troubleshooting",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/66a2aa20c023af733adf987d482d22890ce29463",
-      "language": "Go",
-      "at": "2026-11-04T02:51:47Z"
-    },
-    {
-      "id": "66a2aa20c023",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Expand the README with a quick start, curriculum, test conventions and troubleshooting",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/66a2aa20c023af733adf987d482d22890ce29463",
-      "language": "Go",
-      "at": "2026-11-04T02:51:47Z"
-    },
-    {
-      "id": "b69f38315f93",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "Add the tech-debt label to the PR conventions",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/b69f38315f93f1c0f67851ee03a3bb038005906d",
-      "language": "Go",
-      "at": "2026-11-04T02:49:20Z"
-    },
-    {
-      "id": "b69f38315f93",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add the tech-debt label to the PR conventions",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/b69f38315f93f1c0f67851ee03a3bb038005906d",
-      "language": "Go",
-      "at": "2026-11-04T02:49:20Z"
     }
   ],
   "totals": {
-    "year": 683,
-    "streak": 3
+    "year": 708,
+    "streak": 4
   }
 }
