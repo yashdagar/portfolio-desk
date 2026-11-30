@@ -1,6 +1,276 @@
 {
-  "generatedAt": "2026-11-30T01:03:03.630Z",
+  "generatedAt": "2026-11-30T09:54:26.580Z",
   "commits": [
+    {
+      "id": "00085edb9cc0",
+      "visibility": "personal",
+      "kind": "docs",
+      "message": "docs: richer README, screens moved to an app showcase page",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/00085edb9cc0d62b33c76f5461a58eade12d4c58",
+      "language": "Python",
+      "at": "2026-11-30T09:26:37Z"
+    },
+    {
+      "id": "72419079371f",
+      "visibility": "personal",
+      "kind": "chore",
+      "message": "chore(ci): build the Flutter web app once and reuse it in compose",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/72419079371f5baf323c440ec4f318b1eba731ca",
+      "language": "Python",
+      "at": "2026-11-30T09:21:06Z"
+    },
+    {
+      "id": "ed2f14594c45",
+      "visibility": "personal",
+      "kind": "chore",
+      "message": "chore(app): let the web image take a prebuilt Flutter build",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/ed2f14594c45cb829e938561de80ec5eeef5004e",
+      "language": "Python",
+      "at": "2026-11-30T09:16:51Z"
+    },
+    {
+      "id": "22fb8721567e",
+      "visibility": "personal",
+      "kind": "chore",
+      "message": "chore(ci): cache the docker layers of the compose check",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/22fb8721567edd4d1fdde9e532d4c2285c9398e3",
+      "language": "Python",
+      "at": "2026-11-30T09:10:30Z"
+    },
+    {
+      "id": "feb4e4ee2259",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Leave the landing favicon to the landing PR",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/feb4e4ee2259f0c96e98b8c2b890adf1d75622c1",
+      "language": "Python",
+      "at": "2026-11-30T08:35:18Z"
+    },
+    {
+      "id": "35872247f7c8",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Respect reduced motion in the sound bars, mascot and tick, test the yes and no values",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/35872247f7c8f0a80fc15276f4a29634886cd524",
+      "language": "Python",
+      "at": "2026-11-30T08:26:54Z"
+    },
+    {
+      "id": "924eb3d702be",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Landing: clean review screenshot, drop two unused images, accessible language button",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/924eb3d702be9d01fdec1eddcda8d164d84906a1",
+      "language": "Python",
+      "at": "2026-11-30T08:26:03Z"
+    },
+    {
+      "id": "d1ffe373b0d4",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Keep the squircle corner on the open source button from main",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/d1ffe373b0d441b5d8c6fa92d6e69b415326c854",
+      "language": "Python",
+      "at": "2026-11-30T08:11:59Z"
+    },
+    {
+      "id": "b8f0f6ea0d09",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Landing: new hero and sections, own icons, mascot illustrations, scroll-driven steps, refreshed app screenshots and banners",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/b8f0f6ea0d095327eebdb90e9d68b44ba047e7ec",
+      "language": "Python",
+      "at": "2026-11-30T08:06:51Z"
+    },
+    {
+      "id": "169053ec6fa3",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Replace the app icon set, logo and avatar, add the squircle tick and softer cards",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/169053ec6fa3c510f64936a33dc00feccff1322e",
+      "language": "Python",
+      "at": "2026-11-30T08:06:22Z"
+    },
+    {
+      "id": "460e59c2befc",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Keep the mic shut while the agent waits for a document upload or capture",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/460e59c2befcfb5ef1b456b970809e7f884d6bb4",
+      "language": "Python",
+      "at": "2026-11-30T05:43:23Z"
+    },
+    {
+      "id": "cb1431d059a6",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Make income certificate purpose optional so the agent stops asking it",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/cb1431d059a620ac12891f384113ae866b8c5fef",
+      "language": "Python",
+      "at": "2026-11-30T05:39:58Z"
+    },
+    {
+      "id": "d6d1cdfcf8ab",
+      "visibility": "personal",
+      "kind": "style",
+      "message": "style(landing): make the open source button a squircle",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/d6d1cdfcf8ab976fb367db562c59f6e80229f430",
+      "language": "Python",
+      "at": "2026-11-30T03:24:59Z"
+    },
+    {
+      "id": "0ae7294a66a4",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(knowledge): answer much more about the widow and old age pensions",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/0ae7294a66a4d6dce4e8d04d1c46bfff335a53a4",
+      "language": "Python",
+      "at": "2026-11-30T03:14:10Z"
+    },
+    {
+      "id": "db326b8f50f5",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): confirm each spoken form answer and keep the mic at the bottom",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/db326b8f50f5f649da9116a77e75cea630c8452f",
+      "language": "Python",
+      "at": "2026-11-30T03:13:30Z"
+    },
+    {
+      "id": "9e776650c367",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "Add the new screens: submitted page, complaint, landing and invite (#74)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/9e776650c367bb16c3746c733997f3df30226c45",
+      "language": "Python",
+      "at": "2026-11-30T02:36:10Z"
+    },
+    {
+      "id": "1027a17d14fc",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Landing: no eyebrows or step numbers, aligned screenshots, new fonts (#73)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/1027a17d14fc4c4d547b9e381cd531fcc3d12b59",
+      "language": "Python",
+      "at": "2026-11-30T02:30:38Z"
+    },
+    {
+      "id": "57e8de8fa96d",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Send the idempotency key on complaint requests (#72)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/57e8de8fa96d1d1edffd7c983d80408734cd17a7",
+      "language": "Python",
+      "at": "2026-11-30T02:24:46Z"
+    },
+    {
+      "id": "05a5729bda0b",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Polish the landing page: layered shadows, gradients, icon tiles, scheme cards (#71)",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/05a5729bda0b66d12a15ac0ec3fa381adfc5005b",
+      "language": "Python",
+      "at": "2026-11-30T02:11:35Z"
+    },
+    {
+      "id": "4dc2d058e2c6",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(portal): single bordered form layout for the downloaded PDFs",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/4dc2d058e2c605dc776a39875ca82e45aff49802",
+      "language": "Python",
+      "at": "2026-11-30T01:55:54Z"
+    },
+    {
+      "id": "eaadaa94b093",
+      "visibility": "personal",
+      "kind": "chore",
+      "message": "chore(app): drop unneeded import",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/eaadaa94b09354db5a82abcb91f60c1d96cc1dc3",
+      "language": "Python",
+      "at": "2026-11-30T01:42:50Z"
+    },
+    {
+      "id": "1e485668c20e",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): ask for the PDF in the language the app is set to",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/1e485668c20ed12eb3f2ac51a089af48a3baf234",
+      "language": "Python",
+      "at": "2026-11-30T01:42:38Z"
+    },
+    {
+      "id": "9494b6c287db",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(portal): write the PDFs in one language with a framed professional layout",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/9494b6c287dbc0a3a57d02afcb94b5e87ce2c449",
+      "language": "Python",
+      "at": "2026-11-30T01:41:33Z"
+    },
+    {
+      "id": "0d28fcd2c541",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(portal): redesign the downloaded receipt, certificate and letters",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/0d28fcd2c5411759dc2d785f20c0bedbca9402ac",
+      "language": "Python",
+      "at": "2026-11-30T01:26:52Z"
+    },
+    {
+      "id": "c5eb03db9eab",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(app): send the complaint with an idempotency key, redesign the receipt",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/c5eb03db9eab65b70f5f4b43ef4fa26e0d2ec2f3",
+      "language": "Python",
+      "at": "2026-11-30T01:19:59Z"
+    },
+    {
+      "id": "04e237ce8b58",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(app): read spoken dates with month names and say when not understood",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/04e237ce8b58bfc8238c621e3084703d723856b5",
+      "language": "Python",
+      "at": "2026-11-30T01:12:39Z"
+    },
+    {
+      "id": "840c0ed2d3c3",
+      "visibility": "personal",
+      "kind": "fix",
+      "message": "fix(app): keep the chat out of form voice and bring the form art back",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/840c0ed2d3c343f0b90aa63850397371b2179774",
+      "language": "Python",
+      "at": "2026-11-30T01:07:31Z"
+    },
     {
       "id": "af79559aa43e",
       "visibility": "personal",
@@ -10,6 +280,26 @@
       "url": "https://github.com/yashdagar/sahayak/commit/af79559aa43ea3ac5c16fe0d98e0f296694947d9",
       "language": "Python",
       "at": "2026-11-30T01:00:29Z"
+    },
+    {
+      "id": "e5c982d62bdb",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): speak and listen on the typed application form",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/e5c982d62bdb7734b6cf668658e5f72352e8e48e",
+      "language": "Python",
+      "at": "2026-11-30T00:56:32Z"
+    },
+    {
+      "id": "8801984516e5",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(app): voice commands for the paper picker",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/8801984516e57b22ef4438976eb5146039748ceb",
+      "language": "Python",
+      "at": "2026-11-30T00:38:07Z"
     },
     {
       "id": "388c6f7d9213",
@@ -1710,293 +2000,10 @@
       "url": "https://github.com/yashdagar/the-relay/commit/c6070f321599524ab1c1ada1a01dc5c44bcfebe3",
       "language": "Python",
       "at": "2026-11-10T20:20:29Z"
-    },
-    {
-      "id": "fa4eb1634058",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: add first limits probe, one call per Groq chat model",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/fa4eb1634058d2e78e903ef63beb86aa982cf40b",
-      "language": "Python",
-      "at": "2026-11-10T20:18:41Z"
-    },
-    {
-      "id": "801917aa7d9c",
-      "visibility": "public",
-      "kind": "other",
-      "message": "client: add a streaming client and a Groq limits probe",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/801917aa7d9c55f6308ddb321ea909b50be85198",
-      "language": "Python",
-      "at": "2026-11-10T20:18:20Z"
-    },
-    {
-      "id": "0e0351872bb0",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: add offline retrieval comparison from e99e166",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/0e0351872bb066ae6ec3cbe305455793ef755c11",
-      "language": "Python",
-      "at": "2026-11-10T20:17:02Z"
-    },
-    {
-      "id": "9c82c5c1d2e4",
-      "visibility": "public",
-      "kind": "other",
-      "message": "retrieval: record benchmark start time before the run",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/9c82c5c1d2e4663a827a900071650e361b095b3b",
-      "language": "Python",
-      "at": "2026-11-10T20:17:02Z"
-    },
-    {
-      "id": "d31b0105129c",
-      "visibility": "public",
-      "kind": "other",
-      "message": "tables: compute every write-up table from results.csv",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/d31b0105129ccefc02f6c55d801ee9fb304bd7e1",
-      "language": "Python",
-      "at": "2026-11-10T18:59:55Z"
-    },
-    {
-      "id": "d69eea4cad75",
-      "visibility": "public",
-      "kind": "other",
-      "message": "eval: add retrieval metrics, groundedness and answer grading",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/d69eea4cad75f253da84549433e4b952bfe1bd75",
-      "language": "Python",
-      "at": "2026-11-10T18:31:56Z"
-    },
-    {
-      "id": "094f74ce0e99",
-      "visibility": "public",
-      "kind": "other",
-      "message": "data: replace mos-08 evidence that never matched on word boundaries",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/094f74ce0e9972ceb4a44cad63b58912a82bd7e9",
-      "language": "Python",
-      "at": "2026-11-10T18:31:56Z"
-    },
-    {
-      "id": "bcd7f2eeaab5",
-      "visibility": "public",
-      "kind": "test",
-      "message": "tests: define layer contracts and the gold question set",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/bcd7f2eeaab505656825de3262ce7defe0faa66a",
-      "language": "Python",
-      "at": "2026-11-10T07:37:57Z"
-    },
-    {
-      "id": "b69b9e9f2726",
-      "visibility": "public",
-      "kind": "other",
-      "message": "library: split papers into pieces cited by section and page",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/b69b9e9f27262bb70937e9862073c62d7d18f14a",
-      "language": "Python",
-      "at": "2026-11-10T07:37:56Z"
-    },
-    {
-      "id": "ce5b45beb670",
-      "visibility": "public",
-      "kind": "chore",
-      "message": "chore: scaffold project, library papers and conventions",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/ce5b45beb670a9108a71e46e9231e2c13a41a9e0",
-      "language": "Python",
-      "at": "2026-11-10T07:37:56Z"
-    },
-    {
-      "id": "ec800bf56708",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add quiz review with confidence, variants and a skill roadmap",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/ec800bf567084da6ae851c1172edf4e36e619dd7",
-      "language": "TypeScript",
-      "at": "2026-11-09T17:56:15Z"
-    },
-    {
-      "id": "aa67ddb62cda",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Read the PR through the pulls API in pr-check",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/aa67ddb62cda93ae43d72fa09c72661e2888dfdc",
-      "language": "Go",
-      "at": "2026-11-09T03:25:49Z"
-    },
-    {
-      "id": "aa67ddb62cda",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Read the PR through the pulls API in pr-check",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/aa67ddb62cda93ae43d72fa09c72661e2888dfdc",
-      "language": "Go",
-      "at": "2026-11-09T03:25:49Z"
-    },
-    {
-      "id": "76c53c6e48fe",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Read the PR through the pulls API in pr-check",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/76c53c6e48fe02351096460338f6d336e5fc7479",
-      "language": "TypeScript",
-      "at": "2026-11-09T03:21:56Z"
-    },
-    {
-      "id": "7fa56034e1e2",
-      "visibility": "personal",
-      "kind": "perf",
-      "message": "perf(course): serve lesson pages statically and open Next without waiting",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/7fa56034e1e268f1bdefb5a9ef7bc8491eb2488b",
-      "language": "TypeScript",
-      "at": "2026-11-09T03:18:50Z"
-    },
-    {
-      "id": "68c1a998fdf1",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Make icon snow fully opaque",
-      "repo": "yashdagar/weathers-in-mac",
-      "url": "https://github.com/yashdagar/weathers-in-mac/commit/68c1a998fdf13b7ecf0149a365a423eba0d658a9",
-      "at": "2026-11-08T10:07:39Z"
-    },
-    {
-      "id": "e23273dcb0d4",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Use the snowman ball style for snowballs",
-      "repo": "yashdagar/weathers-in-mac",
-      "url": "https://github.com/yashdagar/weathers-in-mac/commit/e23273dcb0d4ee75940276b9b7b5f443887dffa4",
-      "at": "2026-11-08T10:05:00Z"
-    },
-    {
-      "id": "1dfd641b3de6",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Lock chosen assets, redo snowballs, soften Santa, add icon variations",
-      "repo": "yashdagar/weathers-in-mac",
-      "url": "https://github.com/yashdagar/weathers-in-mac/commit/1dfd641b3de6c94b7d3b71266c94e28265a0e74e",
-      "at": "2026-11-08T09:53:09Z"
-    },
-    {
-      "id": "72190f0f753d",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Revise window snow, snowballs, splat, Santa, frost and icon",
-      "repo": "yashdagar/weathers-in-mac",
-      "url": "https://github.com/yashdagar/weathers-in-mac/commit/72190f0f753d4525ceb1a4654574456ca9b6b13a",
-      "at": "2026-11-08T09:43:10Z"
-    },
-    {
-      "id": "a8902be9261b",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Align FAQ CPU target with budget",
-      "repo": "yashdagar/weathers-in-mac",
-      "url": "https://github.com/yashdagar/weathers-in-mac/commit/a8902be9261bcec76277223d3d80e4ea0b86e5a8",
-      "at": "2026-11-08T07:14:23Z"
-    },
-    {
-      "id": "e2242a543bd7",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add asset options, generation prompts and lean stack decision",
-      "repo": "yashdagar/weathers-in-mac",
-      "url": "https://github.com/yashdagar/weathers-in-mac/commit/e2242a543bd71be0d72442111b3ca932eecb8b08",
-      "at": "2026-11-08T07:14:18Z"
-    },
-    {
-      "id": "5fa0e41983b4",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "Add product README and winter design blueprint",
-      "repo": "yashdagar/weathers-in-mac",
-      "url": "https://github.com/yashdagar/weathers-in-mac/commit/5fa0e41983b4e8bd3f98653be69401e302962f69",
-      "at": "2026-11-08T06:38:51Z"
-    },
-    {
-      "id": "af3a17eccb32",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "feat(restaurant): add nearby listing and menu endpoints",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/af3a17eccb32c64d0c1eba952f4e28b0550eb1cd",
-      "language": "Go",
-      "at": "2026-11-08T05:38:28Z"
-    },
-    {
-      "id": "5e8d9b1b9c2c",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "feat(seed): seed 50 restaurants and one full menu",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/5e8d9b1b9c2c7b02f93c24c7ad3924f33ab0c7dd",
-      "language": "Go",
-      "at": "2026-11-08T05:38:15Z"
-    },
-    {
-      "id": "b86636a545d2",
-      "visibility": "personal",
-      "kind": "feat",
-      "message": "feat(db):add sqlc restaurant and menu queries",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/b86636a545d296f95ce12719d6ec86730d89de0e",
-      "language": "Go",
-      "at": "2026-11-08T05:37:59Z"
-    },
-    {
-      "id": "6b3b8d74edf1",
-      "visibility": "personal",
-      "kind": "fix",
-      "message": "fix(db): store option group limits as unsigned tinyint",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/6b3b8d74edf11cc27a8de0ff154f86de3be14d70",
-      "language": "Go",
-      "at": "2026-11-08T05:37:12Z"
-    },
-    {
-      "id": "69eed8f5d9f1",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "Add Experiment-7 (IMDB sentiment analysis: LR, LSTM, Transformer, BERT)",
-      "repo": "yashdagar/CLNLP",
-      "url": "https://github.com/yashdagar/CLNLP/commit/69eed8f5d9f1b35c91fd659f8c5c8847a93f1bd2",
-      "language": "Jupyter Notebook",
-      "at": "2026-11-05T03:36:41Z"
-    },
-    {
-      "id": "49c670eba93a",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Retry the deploy preview after a failed Netlify build",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/49c670eba93a0e20c0237f01fbb6ced475a03de6",
-      "language": "TypeScript",
-      "at": "2026-11-04T23:31:54Z"
-    },
-    {
-      "id": "0d57aa6259b1",
-      "visibility": "personal",
-      "kind": "chore",
-      "message": "chore(db): add the sqlc config",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/0d57aa6259b1ab52d6d16334376fa09e4d094a73",
-      "language": "Go",
-      "at": "2026-11-04T23:00:06Z"
     }
   ],
   "totals": {
-    "year": 708,
+    "year": 737,
     "streak": 4
   }
 }
