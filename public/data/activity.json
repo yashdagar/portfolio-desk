@@ -1,9 +1,89 @@
 {
-  "generatedAt": "2026-11-30T09:54:26.580Z",
+  "generatedAt": "2026-11-30T23:00:38.765Z",
   "commits": [
     {
+      "id": "c675e66b86f1",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Redraw the share banner with correct Hindi",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/c675e66b86f1ab5fe69ce2e4ce41fcb495bb51de",
+      "language": "Python",
+      "at": "2026-11-30T18:03:05Z"
+    },
+    {
+      "id": "aa91a911f0ed",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Correct the pitch deck size in the README",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/aa91a911f0ede64b655370bf0278b0d772f921d2",
+      "language": "Python",
+      "at": "2026-11-30T18:00:06Z"
+    },
+    {
+      "id": "4777e1bcf48b",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Rework the README around the Round 2 submission",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/4777e1bcf48b30cee7b53e49ec79cc4a2be16b09",
+      "language": "Python",
+      "at": "2026-11-30T17:57:40Z"
+    },
+    {
+      "id": "c4f87be19b04",
+      "visibility": "public",
+      "kind": "chore",
+      "message": "chore: list every setting in .env.example",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/c4f87be19b04569bbc86ec605023abff9dc35c76",
+      "language": "Python",
+      "at": "2026-11-30T10:38:55Z"
+    },
+    {
+      "id": "dae1cd70a413",
+      "visibility": "public",
+      "kind": "chore",
+      "message": "chore(ci): probe the landing page by its brand, not its tagline",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/dae1cd70a413ea1269e6afce999fbede96a69614",
+      "language": "Python",
+      "at": "2026-11-30T10:19:14Z"
+    },
+    {
+      "id": "783fb749c14f",
+      "visibility": "public",
+      "kind": "feat",
+      "message": "feat(auth): read a spoken email without dropping words and say it back in chunks",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/783fb749c14fb8897432936faac3006bf25dc2a5",
+      "language": "Python",
+      "at": "2026-11-30T10:04:48Z"
+    },
+    {
+      "id": "03a79fb50f9c",
+      "visibility": "public",
+      "kind": "fix",
+      "message": "fix(app): offer the password to the browser after every login and signup",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/03a79fb50f9c9140fb0e3bf6fa1e1368194a6bfc",
+      "language": "Python",
+      "at": "2026-11-30T10:00:58Z"
+    },
+    {
+      "id": "47e58a353aed",
+      "visibility": "public",
+      "kind": "fix",
+      "message": "fix(agents): keep a Hindi name that the guard wrongly refused",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/47e58a353aed855381c02ffe49bb8d35d7051a52",
+      "language": "Python",
+      "at": "2026-11-30T09:48:06Z"
+    },
+    {
       "id": "00085edb9cc0",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "docs",
       "message": "docs: richer README, screens moved to an app showcase page",
       "repo": "yashdagar/sahayak",
@@ -13,7 +93,7 @@
     },
     {
       "id": "72419079371f",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "chore",
       "message": "chore(ci): build the Flutter web app once and reuse it in compose",
       "repo": "yashdagar/sahayak",
@@ -23,7 +103,7 @@
     },
     {
       "id": "ed2f14594c45",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "chore",
       "message": "chore(app): let the web image take a prebuilt Flutter build",
       "repo": "yashdagar/sahayak",
@@ -33,7 +113,7 @@
     },
     {
       "id": "22fb8721567e",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "chore",
       "message": "chore(ci): cache the docker layers of the compose check",
       "repo": "yashdagar/sahayak",
@@ -42,8 +122,18 @@
       "at": "2026-11-30T09:10:30Z"
     },
     {
+      "id": "094b9dd439de",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Share banners with the landing fonts and app screens, meta text matching the new landing copy",
+      "repo": "yashdagar/sahayak",
+      "url": "https://github.com/yashdagar/sahayak/commit/094b9dd439deca7f922686b21e8d1dbc3082e07d",
+      "language": "Python",
+      "at": "2026-11-30T08:55:27Z"
+    },
+    {
       "id": "feb4e4ee2259",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Leave the landing favicon to the landing PR",
       "repo": "yashdagar/sahayak",
@@ -53,7 +143,7 @@
     },
     {
       "id": "35872247f7c8",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Respect reduced motion in the sound bars, mascot and tick, test the yes and no values",
       "repo": "yashdagar/sahayak",
@@ -63,7 +153,7 @@
     },
     {
       "id": "924eb3d702be",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Landing: clean review screenshot, drop two unused images, accessible language button",
       "repo": "yashdagar/sahayak",
@@ -73,7 +163,7 @@
     },
     {
       "id": "d1ffe373b0d4",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Keep the squircle corner on the open source button from main",
       "repo": "yashdagar/sahayak",
@@ -83,7 +173,7 @@
     },
     {
       "id": "b8f0f6ea0d09",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Landing: new hero and sections, own icons, mascot illustrations, scroll-driven steps, refreshed app screenshots and banners",
       "repo": "yashdagar/sahayak",
@@ -93,7 +183,7 @@
     },
     {
       "id": "169053ec6fa3",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Replace the app icon set, logo and avatar, add the squircle tick and softer cards",
       "repo": "yashdagar/sahayak",
@@ -103,7 +193,7 @@
     },
     {
       "id": "460e59c2befc",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Keep the mic shut while the agent waits for a document upload or capture",
       "repo": "yashdagar/sahayak",
@@ -113,7 +203,7 @@
     },
     {
       "id": "cb1431d059a6",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Make income certificate purpose optional so the agent stops asking it",
       "repo": "yashdagar/sahayak",
@@ -123,7 +213,7 @@
     },
     {
       "id": "d6d1cdfcf8ab",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "style",
       "message": "style(landing): make the open source button a squircle",
       "repo": "yashdagar/sahayak",
@@ -133,7 +223,7 @@
     },
     {
       "id": "0ae7294a66a4",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(knowledge): answer much more about the widow and old age pensions",
       "repo": "yashdagar/sahayak",
@@ -143,7 +233,7 @@
     },
     {
       "id": "db326b8f50f5",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): confirm each spoken form answer and keep the mic at the bottom",
       "repo": "yashdagar/sahayak",
@@ -153,7 +243,7 @@
     },
     {
       "id": "9e776650c367",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "Add the new screens: submitted page, complaint, landing and invite (#74)",
       "repo": "yashdagar/sahayak",
@@ -163,7 +253,7 @@
     },
     {
       "id": "1027a17d14fc",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Landing: no eyebrows or step numbers, aligned screenshots, new fonts (#73)",
       "repo": "yashdagar/sahayak",
@@ -173,7 +263,7 @@
     },
     {
       "id": "57e8de8fa96d",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Send the idempotency key on complaint requests (#72)",
       "repo": "yashdagar/sahayak",
@@ -183,7 +273,7 @@
     },
     {
       "id": "05a5729bda0b",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Polish the landing page: layered shadows, gradients, icon tiles, scheme cards (#71)",
       "repo": "yashdagar/sahayak",
@@ -193,7 +283,7 @@
     },
     {
       "id": "4dc2d058e2c6",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(portal): single bordered form layout for the downloaded PDFs",
       "repo": "yashdagar/sahayak",
@@ -203,7 +293,7 @@
     },
     {
       "id": "eaadaa94b093",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "chore",
       "message": "chore(app): drop unneeded import",
       "repo": "yashdagar/sahayak",
@@ -213,7 +303,7 @@
     },
     {
       "id": "1e485668c20e",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): ask for the PDF in the language the app is set to",
       "repo": "yashdagar/sahayak",
@@ -223,7 +313,7 @@
     },
     {
       "id": "9494b6c287db",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(portal): write the PDFs in one language with a framed professional layout",
       "repo": "yashdagar/sahayak",
@@ -233,7 +323,7 @@
     },
     {
       "id": "0d28fcd2c541",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(portal): redesign the downloaded receipt, certificate and letters",
       "repo": "yashdagar/sahayak",
@@ -243,7 +333,7 @@
     },
     {
       "id": "c5eb03db9eab",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(app): send the complaint with an idempotency key, redesign the receipt",
       "repo": "yashdagar/sahayak",
@@ -253,7 +343,7 @@
     },
     {
       "id": "04e237ce8b58",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(app): read spoken dates with month names and say when not understood",
       "repo": "yashdagar/sahayak",
@@ -263,7 +353,7 @@
     },
     {
       "id": "840c0ed2d3c3",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(app): keep the chat out of form voice and bring the form art back",
       "repo": "yashdagar/sahayak",
@@ -273,7 +363,7 @@
     },
     {
       "id": "af79559aa43e",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(infra): landing page at root, app under /app/ (#67)",
       "repo": "yashdagar/sahayak",
@@ -283,7 +373,7 @@
     },
     {
       "id": "e5c982d62bdb",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): speak and listen on the typed application form",
       "repo": "yashdagar/sahayak",
@@ -293,7 +383,7 @@
     },
     {
       "id": "8801984516e5",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): voice commands for the paper picker",
       "repo": "yashdagar/sahayak",
@@ -303,7 +393,7 @@
     },
     {
       "id": "388c6f7d9213",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(documents): ask for age certificate and signed affidavit for pensions",
       "repo": "yashdagar/sahayak",
@@ -313,7 +403,7 @@
     },
     {
       "id": "7ac0f93fcda7",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "test",
       "message": "test(agents): 100-row LLM eval set and runner (#64)",
       "repo": "yashdagar/sahayak",
@@ -323,7 +413,7 @@
     },
     {
       "id": "2975812d72a7",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): voice-down message, printed form card, faster typing nudge (#63)",
       "repo": "yashdagar/sahayak",
@@ -333,7 +423,7 @@
     },
     {
       "id": "917c1d3fb3a3",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(dialog): answer and question as separate paragraphs (#62)",
       "repo": "yashdagar/sahayak",
@@ -343,7 +433,7 @@
     },
     {
       "id": "848369988d09",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): take a photo or choose a file for each paper",
       "repo": "yashdagar/sahayak",
@@ -353,7 +443,7 @@
     },
     {
       "id": "aff41fd8d4b5",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): document frame and captcha picture in the chat (#60)",
       "repo": "yashdagar/sahayak",
@@ -363,7 +453,7 @@
     },
     {
       "id": "b6f3c90a1f0a",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(memory): remember what a person applied for with Mem0, only with a key",
       "repo": "yashdagar/sahayak",
@@ -373,7 +463,7 @@
     },
     {
       "id": "d3f358485965",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(documents): ask for every paper before the form and read the uploads",
       "repo": "yashdagar/sahayak",
@@ -383,7 +473,7 @@
     },
     {
       "id": "8488fbdd246e",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(portal): file through the portal's own form with a CAPTCHA the person types",
       "repo": "yashdagar/sahayak",
@@ -393,7 +483,7 @@
     },
     {
       "id": "8ff4ee888f99",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): complaint letters for submitted applications (#58)",
       "repo": "yashdagar/sahayak",
@@ -403,7 +493,7 @@
     },
     {
       "id": "aa9592c28709",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(mockgov): add simulated government portals laid out like the real ones",
       "repo": "yashdagar/sahayak",
@@ -413,7 +503,7 @@
     },
     {
       "id": "190f70c5faa7",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): switch the typed input by what Sahayak asks (#53)",
       "repo": "yashdagar/sahayak",
@@ -423,7 +513,7 @@
     },
     {
       "id": "8f6a1304f838",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(infra): strip quotes from settings and scan for secrets (#55)",
       "repo": "yashdagar/sahayak",
@@ -433,7 +523,7 @@
     },
     {
       "id": "7a7f6c004f36",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(agents): answer pension details once, with an overview",
       "repo": "yashdagar/sahayak",
@@ -443,7 +533,7 @@
     },
     {
       "id": "4bb351a2a86c",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): track an application and download its documents (#56)",
       "repo": "yashdagar/sahayak",
@@ -453,7 +543,7 @@
     },
     {
       "id": "2044aca3923e",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(site): SEO tags, share banners and an invite page (#52)",
       "repo": "yashdagar/sahayak",
@@ -463,7 +553,7 @@
     },
     {
       "id": "1378f4cdb4b7",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "test",
       "message": "test(evals): add the made-up name, pressure and delete-everything utterances",
       "repo": "yashdagar/sahayak",
@@ -473,7 +563,7 @@
     },
     {
       "id": "098231344302",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(agents): refuse a name the person never said",
       "repo": "yashdagar/sahayak",
@@ -483,7 +573,7 @@
     },
     {
       "id": "2b297f32609b",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(documents): add an API Setu client for issued income certificates",
       "repo": "yashdagar/sahayak",
@@ -493,7 +583,7 @@
     },
     {
       "id": "7e243176e456",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "docs",
       "message": "docs: rich README, design system and screens guide (#48)",
       "repo": "yashdagar/sahayak",
@@ -503,7 +593,7 @@
     },
     {
       "id": "8c90f8d2e4fc",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(agents): erase everything on 'sab mita do' after a yes",
       "repo": "yashdagar/sahayak",
@@ -513,7 +603,7 @@
     },
     {
       "id": "2bdf5ccc0fc6",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(portal): fall back to a printable form when the portal is unreachable",
       "repo": "yashdagar/sahayak",
@@ -523,7 +613,7 @@
     },
     {
       "id": "99c30c1b24dc",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(knowledge): answer open scheme questions from per-scheme packs",
       "repo": "yashdagar/sahayak",
@@ -533,7 +623,7 @@
     },
     {
       "id": "4c5ce539c380",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(documents): read, classify and check documents, with a demo set and an upload endpoint",
       "repo": "yashdagar/sahayak",
@@ -543,7 +633,7 @@
     },
     {
       "id": "a1115cf9b7b3",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(portal): add the portal adapter, mock timeline, status and document downloads",
       "repo": "yashdagar/sahayak",
@@ -553,7 +643,7 @@
     },
     {
       "id": "70c8768e375b",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(agents): refuse pressure to send and test the global edge cases",
       "repo": "yashdagar/sahayak",
@@ -563,7 +653,7 @@
     },
     {
       "id": "69fcdd0f6371",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(rules): rank ration card exclusions and inclusions, cap widow age by config",
       "repo": "yashdagar/sahayak",
@@ -573,7 +663,7 @@
     },
     {
       "id": "3913b5f11d26",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(data): add details, households and who an application is for",
       "repo": "yashdagar/sahayak",
@@ -583,7 +673,7 @@
     },
     {
       "id": "cb0d86d4bb67",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "docs",
       "message": "docs: report on government portals and APIs for the scheme adapters",
       "repo": "yashdagar/sahayak",
@@ -593,7 +683,7 @@
     },
     {
       "id": "5d2d8611c4ed",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "docs",
       "message": "docs: write down the events and endpoints the app builds against",
       "repo": "yashdagar/sahayak",
@@ -603,7 +693,7 @@
     },
     {
       "id": "4c88660209fd",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): own icon set, compact voice notice, tidier rows",
       "repo": "yashdagar/sahayak",
@@ -613,7 +703,7 @@
     },
     {
       "id": "629289080c0b",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): animate the new screens",
       "repo": "yashdagar/sahayak",
@@ -623,7 +713,7 @@
     },
     {
       "id": "26abfe0b3589",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): add application, receipt, my applications, schemes and profile screens",
       "repo": "yashdagar/sahayak",
@@ -633,7 +723,7 @@
     },
     {
       "id": "38413060149a",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(forms): list a person's applications and return the id with each change",
       "repo": "yashdagar/sahayak",
@@ -643,7 +733,7 @@
     },
     {
       "id": "e7eb18565c14",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(app): stop dropping answers that repeat the question's words",
       "repo": "yashdagar/sahayak",
@@ -653,7 +743,7 @@
     },
     {
       "id": "75bf86ac7712",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): say aloud when nothing was heard or the mic was closed",
       "repo": "yashdagar/sahayak",
@@ -663,7 +753,7 @@
     },
     {
       "id": "d9cfb2c45948",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(agents): accept a yes said in other words, like \"that's right\"",
       "repo": "yashdagar/sahayak",
@@ -673,7 +763,7 @@
     },
     {
       "id": "c5eac826a59e",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(agents): take every fact in one go and do not re-confirm a yes/no answer",
       "repo": "yashdagar/sahayak",
@@ -683,7 +773,7 @@
     },
     {
       "id": "e1304718bb91",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "docs",
       "message": "docs: document the SMTP settings for the password reset email",
       "repo": "yashdagar/sahayak",
@@ -693,7 +783,7 @@
     },
     {
       "id": "5dbe7cb8569a",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(auth): reset a forgotten password by voice and email link",
       "repo": "yashdagar/sahayak",
@@ -703,7 +793,7 @@
     },
     {
       "id": "13c0b2efe256",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): press any on-screen button by voice",
       "repo": "yashdagar/sahayak",
@@ -713,7 +803,7 @@
     },
     {
       "id": "41fff3532e51",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): choose the language by voice, and keep welcome listening after a tap",
       "repo": "yashdagar/sahayak",
@@ -723,7 +813,7 @@
     },
     {
       "id": "c64981fbba42",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "test",
       "message": "test(config): type the settings override so mypy passes on tests",
       "repo": "yashdagar/sahayak",
@@ -733,7 +823,7 @@
     },
     {
       "id": "851448ae46b9",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "refactor",
       "message": "refactor(forms): remove the OTP step so agreeing to the form submits it",
       "repo": "yashdagar/sahayak",
@@ -743,7 +833,7 @@
     },
     {
       "id": "d0cd6f42a21c",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(agents): hint sava amounts correctly and treat an English no as no",
       "repo": "yashdagar/sahayak",
@@ -753,7 +843,7 @@
     },
     {
       "id": "4ae22b8bb8ab",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(app): save a made password in the browser and use it to log in",
       "repo": "yashdagar/sahayak",
@@ -763,7 +853,7 @@
     },
     {
       "id": "cb01cd95dd26",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(app): make word passwords harder to guess and parse spoken answers more strictly",
       "repo": "yashdagar/sahayak",
@@ -773,7 +863,7 @@
     },
     {
       "id": "02e15bc26924",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(app): share one token refresh between callers that hit a 401 together",
       "repo": "yashdagar/sahayak",
@@ -783,7 +873,7 @@
     },
     {
       "id": "1ec3ee491898",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(speech): cap anonymous spending and bound the speech cache",
       "repo": "yashdagar/sahayak",
@@ -793,7 +883,7 @@
     },
     {
       "id": "ee323e4deba3",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(dialog): run turns on one conversation one at a time",
       "repo": "yashdagar/sahayak",
@@ -803,7 +893,7 @@
     },
     {
       "id": "48c7a93e810d",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(config): refuse to start in production without a strong JWT secret",
       "repo": "yashdagar/sahayak",
@@ -813,7 +903,7 @@
     },
     {
       "id": "8b7d7bdeb195",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): log in by voice, and pick sign-up or login by voice on welcome",
       "repo": "yashdagar/sahayak",
@@ -823,7 +913,7 @@
     },
     {
       "id": "c5cc46650cf8",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): sign up by voice with a password made of spoken words",
       "repo": "yashdagar/sahayak",
@@ -833,7 +923,7 @@
     },
     {
       "id": "5d7196cfc37d",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(auth): understand start, language and login replies, and name and email together",
       "repo": "yashdagar/sahayak",
@@ -843,7 +933,7 @@
     },
     {
       "id": "db1caf436648",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "test",
       "message": "test: keep only the tests that guard what review cannot",
       "repo": "yashdagar/sahayak",
@@ -853,7 +943,7 @@
     },
     {
       "id": "a3bcdbc62107",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): show details as done rows with change, and choices as cards",
       "repo": "yashdagar/sahayak",
@@ -863,7 +953,7 @@
     },
     {
       "id": "8de3ad59ab4f",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(agents): list the account's people, take taps and changes, answer scheme questions",
       "repo": "yashdagar/sahayak",
@@ -873,7 +963,7 @@
     },
     {
       "id": "e01db0ed4da0",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Carry the voice, understanding and Sarvam work onto main after #35",
       "repo": "yashdagar/sahayak",
@@ -883,7 +973,7 @@
     },
     {
       "id": "1bfeb9256104",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): keep the screen to the question and speak problems aloud",
       "repo": "yashdagar/sahayak",
@@ -893,7 +983,7 @@
     },
     {
       "id": "e179fb63c455",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): talk hands-free after one tap",
       "repo": "yashdagar/sahayak",
@@ -903,7 +993,7 @@
     },
     {
       "id": "57f715e718e0",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "fix(app): show village/town buttons for the area_type key",
       "repo": "yashdagar/sahayak",
@@ -913,7 +1003,7 @@
     },
     {
       "id": "1e5e5cbd9624",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "feat(app): collect details one step at a time",
       "repo": "yashdagar/sahayak",
@@ -923,7 +1013,7 @@
     },
     {
       "id": "eb8e864a8cb6",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Load CanvasKit from the site instead of gstatic",
       "repo": "yashdagar/sahayak",
@@ -933,7 +1023,7 @@
     },
     {
       "id": "710fac93d023",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Deploy the backend to Azure and Render after each image build",
       "repo": "yashdagar/sahayak",
@@ -943,7 +1033,7 @@
     },
     {
       "id": "ee9d77a0ae93",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Store the four in-scope schemes in the database",
       "repo": "yashdagar/sahayak",
@@ -953,7 +1043,7 @@
     },
     {
       "id": "2d5728ece744",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Run CI jobs only for the code a change touches",
       "repo": "yashdagar/sahayak",
@@ -963,7 +1053,7 @@
     },
     {
       "id": "764de4b9185d",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Send the website's API calls to Azure",
       "repo": "yashdagar/sahayak",
@@ -973,7 +1063,7 @@
     },
     {
       "id": "046eaa22175d",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Run turns on Groq and Gemini and read the name back",
       "repo": "yashdagar/sahayak",
@@ -983,7 +1073,7 @@
     },
     {
       "id": "a5b55cb3a0f4",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Publish the backend image to GHCR on every merge to main",
       "repo": "yashdagar/sahayak",
@@ -993,7 +1083,7 @@
     },
     {
       "id": "75e3d0e07e31",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Forward the Netlify site's /api to the Render backend",
       "repo": "yashdagar/sahayak",
@@ -1003,7 +1093,7 @@
     },
     {
       "id": "1ec0aadaa98f",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Configure Groq and Gemini instead of OpenAI",
       "repo": "yashdagar/sahayak",
@@ -1013,7 +1103,7 @@
     },
     {
       "id": "af4a3ec40b64",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Show the OTP on screen in the hosted demo and let the app resume the open conversation",
       "repo": "yashdagar/sahayak",
@@ -1023,7 +1113,7 @@
     },
     {
       "id": "c135e7baf7f7",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Redraw every Lottie scene as a detailed isometric illustration and layer the voice wave",
       "repo": "yashdagar/sahayak",
@@ -1033,7 +1123,7 @@
     },
     {
       "id": "e1871fecc084",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Use Neon for Postgres and accept its connection string",
       "repo": "yashdagar/sahayak",
@@ -1043,7 +1133,7 @@
     },
     {
       "id": "66a3bc6857eb",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "Add hand-written Lottie animations to the splash, language, voice and offline states",
       "repo": "yashdagar/sahayak",
@@ -1053,7 +1143,7 @@
     },
     {
       "id": "5e5f0471ff7e",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Ask for a language on first launch and serve every string in Hindi or English",
       "repo": "yashdagar/sahayak",
@@ -1063,7 +1153,7 @@
     },
     {
       "id": "3a4ac4e95df3",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Manage the schema with Alembic migrations and seed demo data on first boot",
       "repo": "yashdagar/sahayak",
@@ -1073,7 +1163,7 @@
     },
     {
       "id": "9a4ddb84d43f",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Serve the web build from Netlify with the same headers as nginx",
       "repo": "yashdagar/sahayak",
@@ -1083,7 +1173,7 @@
     },
     {
       "id": "3e7378db0fdf",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Merge main into feat/form-catalog",
       "repo": "yashdagar/sahayak",
@@ -1093,7 +1183,7 @@
     },
     {
       "id": "fd841e55d1e5",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Write down how to contribute and run CI's checks locally",
       "repo": "yashdagar/sahayak",
@@ -1103,7 +1193,7 @@
     },
     {
       "id": "bc520ea1f907",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Describe forms as data and plan for accounts that act for many people",
       "repo": "yashdagar/sahayak",
@@ -1113,7 +1203,7 @@
     },
     {
       "id": "4606132f2df0",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Keep sessions and rate limits in Redis, require idempotency keys, log every request",
       "repo": "yashdagar/sahayak",
@@ -1123,7 +1213,7 @@
     },
     {
       "id": "0da87f52c53f",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "feat",
       "message": "Add the agent skeleton and drop the rule-based parser",
       "repo": "yashdagar/sahayak",
@@ -1133,7 +1223,7 @@
     },
     {
       "id": "0e95015529d6",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Fill scheme forms from the confirmed profile and submit only after consent and OTP",
       "repo": "yashdagar/sahayak",
@@ -1143,7 +1233,7 @@
     },
     {
       "id": "dc6632a495da",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Talk to Sahayak on the home screen, resume the open conversation, and stop when the server is gone",
       "repo": "yashdagar/sahayak",
@@ -1153,7 +1243,7 @@
     },
     {
       "id": "92cafd6c748d",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Understand Hindi and Hinglish answers and confirm each fact before using it",
       "repo": "yashdagar/sahayak",
@@ -1163,7 +1253,7 @@
     },
     {
       "id": "68e60a7909d0",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Let people speak by holding one button, and say why when a turn is cut",
       "repo": "yashdagar/sahayak",
@@ -1173,7 +1263,7 @@
     },
     {
       "id": "4a0d41e5799e",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Decide scheme eligibility with fixed rules, never an AI guess",
       "repo": "yashdagar/sahayak",
@@ -1183,7 +1273,7 @@
     },
     {
       "id": "7328abfa51f0",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "fix",
       "message": "Fix const overlay so the app compiles",
       "repo": "yashdagar/sahayak",
@@ -1193,7 +1283,7 @@
     },
     {
       "id": "649fda9d4eba",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Keep the connectivity banner readable on wide screens",
       "repo": "yashdagar/sahayak",
@@ -1203,7 +1293,7 @@
     },
     {
       "id": "6bcde4f77bc1",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Show the user when the internet drops and when it comes back",
       "repo": "yashdagar/sahayak",
@@ -1213,7 +1303,7 @@
     },
     {
       "id": "0503cce931f0",
-      "visibility": "personal",
+      "visibility": "public",
       "kind": "other",
       "message": "Set up Sahayak: FastAPI auth, Flutter app, Docker Compose and CI",
       "repo": "yashdagar/sahayak",
@@ -1910,100 +2000,10 @@
       "url": "https://github.com/yashdagar/the-relay/commit/67777c96235d7b88586e1f9b16b78409e53eb391",
       "language": "Python",
       "at": "2026-11-10T21:12:06Z"
-    },
-    {
-      "id": "072e369490ac",
-      "visibility": "public",
-      "kind": "other",
-      "message": "evaluate: add a paced runner that grades the gold set into results rows",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/072e369490acba6fa13e7b03cca8f42b1708ed9d",
-      "language": "Python",
-      "at": "2026-11-10T20:43:05Z"
-    },
-    {
-      "id": "0054460d6b9d",
-      "visibility": "public",
-      "kind": "other",
-      "message": "pipeline: understand, retrieve, decide, draft and check under a deadline",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/0054460d6b9dd371163d7049357326c452ee6583",
-      "language": "Python",
-      "at": "2026-11-10T20:41:33Z"
-    },
-    {
-      "id": "ae1e51167acb",
-      "visibility": "public",
-      "kind": "other",
-      "message": "governor: add per-model budget buckets synced from Groq responses",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/ae1e51167acb274b6d2888fb01c4c0fa6689c256",
-      "language": "Python",
-      "at": "2026-11-10T20:37:21Z"
-    },
-    {
-      "id": "8a1eb47a37bb",
-      "visibility": "public",
-      "kind": "other",
-      "message": "standin: add a Groq-shaped stand-in calibrated from the latency probe",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/8a1eb47a37bb698ee1607051f3fbce6737fbe842",
-      "language": "Python",
-      "at": "2026-11-10T20:36:40Z"
-    },
-    {
-      "id": "9b4c16dd54a5",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: add requests-per-minute and tokens-per-minute probes",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/9b4c16dd54a560acdf7d7789fd254b946625de2e",
-      "language": "Python",
-      "at": "2026-11-10T20:30:39Z"
-    },
-    {
-      "id": "72545247f8c0",
-      "visibility": "public",
-      "kind": "other",
-      "message": "client: redact the organization id from recorded error bodies",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/72545247f8c0aab7a13c6625f9c752b1791d3748",
-      "language": "Python",
-      "at": "2026-11-10T20:30:13Z"
-    },
-    {
-      "id": "f44acc863c00",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: add latency probe, 20 draft calls on each of three models",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/f44acc863c001880dbed030e0301735e1cc8b303",
-      "language": "Python",
-      "at": "2026-11-10T20:29:54Z"
-    },
-    {
-      "id": "3aedbbabcf66",
-      "visibility": "public",
-      "kind": "other",
-      "message": "eval: grade the formats real models actually write",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/3aedbbabcf66233281c9bbc5d40574585d71db83",
-      "language": "Python",
-      "at": "2026-11-10T20:29:47Z"
-    },
-    {
-      "id": "c6070f321599",
-      "visibility": "public",
-      "kind": "other",
-      "message": "probe: add latency, requests-per-minute and tokens-per-minute phases",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/c6070f321599524ab1c1ada1a01dc5c44bcfebe3",
-      "language": "Python",
-      "at": "2026-11-10T20:20:29Z"
     }
   ],
   "totals": {
-    "year": 737,
+    "year": 746,
     "streak": 4
   }
 }
