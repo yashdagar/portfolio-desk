@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-11-30T23:00:38.765Z",
+  "generatedAt": "2026-12-01T11:33:36.701Z",
   "commits": [
+    {
+      "id": "cfb42aad5a37",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Delete home_bg.webp",
+      "repo": "yashdagar/yashdagar",
+      "url": "https://github.com/yashdagar/yashdagar/commit/cfb42aad5a3738e331ca393a37f2a2f8f9e88d11",
+      "at": "2026-12-01T06:37:52Z"
+    },
+    {
+      "id": "2fdf93ea0325",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Rebuild profile README as comic-style image panels",
+      "repo": "yashdagar/yashdagar",
+      "url": "https://github.com/yashdagar/yashdagar/commit/2fdf93ea03252d5c7eabd6290b8a687cd2b6be2d",
+      "at": "2026-12-01T06:34:12Z"
+    },
     {
       "id": "c675e66b86f1",
       "visibility": "public",
@@ -1980,30 +1998,10 @@
       "url": "https://github.com/yashdagar/the-relay/commit/728b2ee4ccd9785cf36b616267d5c84dac02a2de",
       "language": "Python",
       "at": "2026-11-10T21:13:29Z"
-    },
-    {
-      "id": "901d5fde638a",
-      "visibility": "public",
-      "kind": "other",
-      "message": "pipeline: trace every model attempt on the reply",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/901d5fde638acd8260427c593c6c0b31bb46ffe2",
-      "language": "Python",
-      "at": "2026-11-10T21:13:12Z"
-    },
-    {
-      "id": "67777c96235d",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: add first full real evaluation on the default setting",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/67777c96235d7b88586e1f9b16b78409e53eb391",
-      "language": "Python",
-      "at": "2026-11-10T21:12:06Z"
     }
   ],
   "totals": {
-    "year": 746,
-    "streak": 4
+    "year": 748,
+    "streak": 5
   }
 }
