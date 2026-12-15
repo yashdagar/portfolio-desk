@@ -1,6 +1,126 @@
 {
-  "generatedAt": "2026-12-14T21:51:17.994Z",
+  "generatedAt": "2026-12-15T15:52:01.250Z",
   "commits": [
+    {
+      "id": "3227b3460fba",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Rework streaks around calm days and move all wording into copy/en.json",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/3227b3460fbad9dd94e9ab16c2b91dc416264af6",
+      "language": "Swift",
+      "at": "2026-12-15T12:37:53Z"
+    },
+    {
+      "id": "29ec9266ac5e",
+      "visibility": "public",
+      "kind": "feat",
+      "message": "Add email sign-in, two-way sync and a settings sheet",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/29ec9266ac5e83db675fb84aede44c139b872d0a",
+      "language": "Swift",
+      "at": "2026-12-15T11:48:48Z"
+    },
+    {
+      "id": "44e7a4af7333",
+      "visibility": "public",
+      "kind": "feat",
+      "message": "Add light, dark and tinted app icons and target iOS 26",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/44e7a4af7333a1f83ce15e6a17e0062d30f36e12",
+      "language": "Swift",
+      "at": "2026-12-15T11:10:28Z"
+    },
+    {
+      "id": "a3c0ebb7ea73",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Prune pg_cron run history older than 7 days every night",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/a3c0ebb7ea73d01a12654d79398da7c195bee014",
+      "language": "Swift",
+      "at": "2026-12-15T10:52:58Z"
+    },
+    {
+      "id": "a37697875573",
+      "visibility": "public",
+      "kind": "feat",
+      "message": "Add Supabase backend for server-side reminders",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/a37697875573d2a5c614cac5fd700b4beb6f17f3",
+      "language": "Swift",
+      "at": "2026-12-15T10:27:28Z"
+    },
+    {
+      "id": "cc6a92e86b58",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Make the add panel's quick chips toggle",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/cc6a92e86b58bb4b1bf2c07d7dca60f02840bcec",
+      "language": "Swift",
+      "at": "2026-12-15T09:43:58Z"
+    },
+    {
+      "id": "616a980e92fd",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Rename README section images so GitHub drops its cache",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/616a980e92fde523612fea2551cb22f1b8bcf897",
+      "language": "Swift",
+      "at": "2026-12-15T03:53:09Z"
+    },
+    {
+      "id": "955eaa236637",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Render README section images on a transparent background",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/955eaa23663709a975e7fe114ea627a24743a83b",
+      "language": "Swift",
+      "at": "2026-12-15T03:52:45Z"
+    },
+    {
+      "id": "590193e21571",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Replace floating README icons with app crops",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/590193e215717c8103695c3831746fe8bcaf50cd",
+      "language": "Swift",
+      "at": "2026-12-15T03:51:57Z"
+    },
+    {
+      "id": "e742d3aec390",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Use ChatGPT-written in-app copy and contributing guide",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/e742d3aec3903f8b5265754e67105d6c7cb94197",
+      "language": "Swift",
+      "at": "2026-12-15T03:51:57Z"
+    },
+    {
+      "id": "3bc1b8c363be",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Use the tide tagline and ChatGPT-written README copy",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/3bc1b8c363be3582106e147c7cee35d2171967ec",
+      "language": "Swift",
+      "at": "2026-12-15T03:40:58Z"
+    },
+    {
+      "id": "5f9ea3c28d7a",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Start Docket: tide, streak, capture and local reminders",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/5f9ea3c28d7ac5b489b781545ac171f36fd03911",
+      "language": "Swift",
+      "at": "2026-12-15T03:26:13Z"
+    },
     {
       "id": "cfb42aad5a37",
       "visibility": "public",
@@ -1878,130 +1998,10 @@
       "url": "https://github.com/yashdagar/the-relay/commit/3399db13ff8c84c6b25c045651f5ed42662136fe",
       "language": "Python",
       "at": "2026-11-11T11:25:12Z"
-    },
-    {
-      "id": "f801c66d0c65",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: keep three load runs invalidated by laptop sleep",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/f801c66d0c657d3a5aa154baea84bdc9f783684a",
-      "language": "Python",
-      "at": "2026-11-11T03:06:51Z"
-    },
-    {
-      "id": "fceb37315025",
-      "visibility": "public",
-      "kind": "other",
-      "message": "load: drive five load shapes against the stand-in at free-tier limits",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/fceb37315025f439b940c46faa7c8681e86697df",
-      "language": "Python",
-      "at": "2026-11-10T22:17:57Z"
-    },
-    {
-      "id": "56424550a905",
-      "visibility": "public",
-      "kind": "other",
-      "message": "pipeline: reply at once when no checked answer is affordable today",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/56424550a905474bf7af97a2dd764327f0ecfdfd",
-      "language": "Python",
-      "at": "2026-11-10T22:17:57Z"
-    },
-    {
-      "id": "fb9dd6bba7dd",
-      "visibility": "public",
-      "kind": "other",
-      "message": "governor: treat an empty local daily bucket as exhausted",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/fb9dd6bba7ddcb4629ccdf40554b6d10e7681b60",
-      "language": "Python",
-      "at": "2026-11-10T22:17:57Z"
-    },
-    {
-      "id": "da65082b8c97",
-      "visibility": "public",
-      "kind": "other",
-      "message": "standin: answer gold questions from their evidence in oracle mode",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/da65082b8c974e06e3cef5f72679cbedcc15ea91",
-      "language": "Python",
-      "at": "2026-11-10T22:17:57Z"
-    },
-    {
-      "id": "74c1a318105c",
-      "visibility": "public",
-      "kind": "other",
-      "message": "pipeline: let the router name the paper for each sub-question",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/74c1a318105c6e1f40014cf8ca26388c5a916f87",
-      "language": "Python",
-      "at": "2026-11-10T21:52:53Z"
-    },
-    {
-      "id": "7a619c09a532",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: add re-run of four questions after the truncation and feedback fixes",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/7a619c09a532e928e2b474ec432825ba1024e977",
-      "language": "Python",
-      "at": "2026-11-10T21:52:53Z"
-    },
-    {
-      "id": "d9fb9885bb3f",
-      "visibility": "public",
-      "kind": "other",
-      "message": "pipeline: reject truncated drafts and keep sub-question passages on the lean path",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/d9fb9885bb3f1a4709ff8134833f7d6a2e624bf5",
-      "language": "Python",
-      "at": "2026-11-10T21:49:54Z"
-    },
-    {
-      "id": "64bd1e5381b9",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: add targeted re-run of the ten failed questions",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/64bd1e5381b9424348b733adea748979350bc2e9",
-      "language": "Python",
-      "at": "2026-11-10T21:49:53Z"
-    },
-    {
-      "id": "60432f9fa480",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: add router-only check after the glossary fix",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/60432f9fa480125b3d09c7148b7e53de9e65dfb9",
-      "language": "Python",
-      "at": "2026-11-10T21:45:05Z"
-    },
-    {
-      "id": "6b5cf62e6db3",
-      "visibility": "public",
-      "kind": "other",
-      "message": "prompts: give the router a glossary of each paper's own names",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/6b5cf62e6db3f5f1152a19c4c7439971708a4161",
-      "language": "Python",
-      "at": "2026-11-10T21:39:57Z"
-    },
-    {
-      "id": "728b2ee4ccd9",
-      "visibility": "public",
-      "kind": "other",
-      "message": "eval: match number words against digit facts",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/728b2ee4ccd9785cf36b616267d5c84dac02a2de",
-      "language": "Python",
-      "at": "2026-11-10T21:13:29Z"
     }
   ],
   "totals": {
-    "year": 748,
-    "streak": 0
+    "year": 760,
+    "streak": 1
   }
 }
