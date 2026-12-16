@@ -1,9 +1,49 @@
 {
-  "generatedAt": "2026-12-15T15:52:01.250Z",
+  "generatedAt": "2026-12-16T07:34:38.989Z",
   "commits": [
     {
+      "id": "99a82da831c7",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Keep the copy folder inside DocketCore so SwiftPM bundles it everywhere",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/99a82da831c7bf2e12bc4ee7bdc6605b9af871a3",
+      "language": "Swift",
+      "at": "2026-12-15T17:07:28Z"
+    },
+    {
+      "id": "682117e6877b",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "Add voice, AI and manual capture, task editing, alarms and a Live Activity",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/682117e6877b87de07017b4dc24467de933b96bb",
+      "language": "Swift",
+      "at": "2026-12-15T17:01:15Z"
+    },
+    {
+      "id": "780a8c558f9c",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "Add the assistant function that turns plain words into task changes",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/780a8c558f9c81528209e4a38547c59ce0bd7080",
+      "language": "Swift",
+      "at": "2026-12-15T17:01:15Z"
+    },
+    {
+      "id": "3637851fe8b0",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Run Swift, function and database tests on every push",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/3637851fe8b05351a9bd960f2e2a9ed029ea5975",
+      "language": "Swift",
+      "at": "2026-12-15T17:01:15Z"
+    },
+    {
       "id": "3227b3460fba",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Rework streaks around calm days and move all wording into copy/en.json",
       "repo": "yashdagar/docket",
@@ -13,7 +53,7 @@
     },
     {
       "id": "29ec9266ac5e",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "feat",
       "message": "Add email sign-in, two-way sync and a settings sheet",
       "repo": "yashdagar/docket",
@@ -23,7 +63,7 @@
     },
     {
       "id": "44e7a4af7333",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "feat",
       "message": "Add light, dark and tinted app icons and target iOS 26",
       "repo": "yashdagar/docket",
@@ -33,7 +73,7 @@
     },
     {
       "id": "a3c0ebb7ea73",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Prune pg_cron run history older than 7 days every night",
       "repo": "yashdagar/docket",
@@ -43,7 +83,7 @@
     },
     {
       "id": "a37697875573",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "feat",
       "message": "Add Supabase backend for server-side reminders",
       "repo": "yashdagar/docket",
@@ -53,7 +93,7 @@
     },
     {
       "id": "cc6a92e86b58",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Make the add panel's quick chips toggle",
       "repo": "yashdagar/docket",
@@ -63,7 +103,7 @@
     },
     {
       "id": "616a980e92fd",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Rename README section images so GitHub drops its cache",
       "repo": "yashdagar/docket",
@@ -73,7 +113,7 @@
     },
     {
       "id": "955eaa236637",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Render README section images on a transparent background",
       "repo": "yashdagar/docket",
@@ -83,7 +123,7 @@
     },
     {
       "id": "590193e21571",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Replace floating README icons with app crops",
       "repo": "yashdagar/docket",
@@ -93,7 +133,7 @@
     },
     {
       "id": "e742d3aec390",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Use ChatGPT-written in-app copy and contributing guide",
       "repo": "yashdagar/docket",
@@ -103,7 +143,7 @@
     },
     {
       "id": "3bc1b8c363be",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Use the tide tagline and ChatGPT-written README copy",
       "repo": "yashdagar/docket",
@@ -113,7 +153,7 @@
     },
     {
       "id": "5f9ea3c28d7a",
-      "visibility": "public",
+      "visibility": "personal",
       "kind": "other",
       "message": "Start Docket: tide, streak, capture and local reminders",
       "repo": "yashdagar/docket",
@@ -1958,50 +1998,10 @@
       "url": "https://github.com/yashdagar/the-relay/commit/065ed8b40e7442d7cc053d4c09bf3adedd806d1a",
       "language": "Python",
       "at": "2026-11-11T11:54:51Z"
-    },
-    {
-      "id": "8c6fc41268d6",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: add the hybrid Table 3 run after the decide-score fix",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/8c6fc41268d68a09f2d534d472b2be9e547b1708",
-      "language": "Python",
-      "at": "2026-11-11T11:34:02Z"
-    },
-    {
-      "id": "73596fc95187",
-      "visibility": "public",
-      "kind": "other",
-      "message": "tables: assemble results.csv from a run manifest and render the tables",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/73596fc951871ad5a6c4b70afc9cfe463918e452",
-      "language": "Python",
-      "at": "2026-11-11T11:26:41Z"
-    },
-    {
-      "id": "7b4964fb9360",
-      "visibility": "public",
-      "kind": "other",
-      "message": "tables: price each request from its step trace",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/7b4964fb9360067a210e22e6965e7170c1f47ac4",
-      "language": "Python",
-      "at": "2026-11-11T11:25:54Z"
-    },
-    {
-      "id": "3399db13ff8c",
-      "visibility": "public",
-      "kind": "other",
-      "message": "pipeline: decide on the lexical score whatever the ranking method",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/3399db13ff8c84c6b25c045651f5ed42662136fe",
-      "language": "Python",
-      "at": "2026-11-11T11:25:12Z"
     }
   ],
   "totals": {
-    "year": 760,
+    "year": 764,
     "streak": 1
   }
 }
