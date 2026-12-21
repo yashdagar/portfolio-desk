@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-20T22:01:17.432Z",
+  "generatedAt": "2026-12-21T01:18:25.858Z",
   "commits": [
+    {
+      "id": "763515a220d0",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Rework Today, capture, detail and onboarding around fewer taps",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/763515a220d0b84b71dcf5645876f1fd2aabb04d",
+      "language": "Swift",
+      "at": "2026-12-21T00:53:06Z"
+    },
+    {
+      "id": "e602450a05a3",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(auth): add signup, login, token refresh and a JWT middleware",
+      "repo": "yashdagar/zomato-prep-work",
+      "url": "https://github.com/yashdagar/zomato-prep-work/commit/e602450a05a35b3f3fa50a6f36327c726d85ce45",
+      "language": "Go",
+      "at": "2026-12-21T00:40:30Z"
+    },
+    {
+      "id": "0e6652e1e294",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(httpx): share one structured error writer across handlers",
+      "repo": "yashdagar/zomato-prep-work",
+      "url": "https://github.com/yashdagar/zomato-prep-work/commit/0e6652e1e294e549df8ab4762e4493f7d15523c8",
+      "language": "Go",
+      "at": "2026-12-21T00:40:30Z"
+    },
+    {
+      "id": "33dfd5d539cb",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(db): add orders, order lines, order events and outbox tables",
+      "repo": "yashdagar/zomato-prep-work",
+      "url": "https://github.com/yashdagar/zomato-prep-work/commit/33dfd5d539cb9949da59e113f965d5cb27a7bfb0",
+      "language": "Go",
+      "at": "2026-12-21T00:40:30Z"
+    },
+    {
+      "id": "add9daa7a7cb",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "feat(db): add the users table",
+      "repo": "yashdagar/zomato-prep-work",
+      "url": "https://github.com/yashdagar/zomato-prep-work/commit/add9daa7a7cb2964943cb8df686e67546c86e3ac",
+      "language": "Go",
+      "at": "2026-12-21T00:40:30Z"
+    },
+    {
+      "id": "811a2c3cb7f8",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "Add achievements map, tear-off timeline calendar and Jade photos",
+      "repo": "yashdagar/portfolio-anime",
+      "url": "https://github.com/yashdagar/portfolio-anime/commit/811a2c3cb7f8bac35c07c0bd3c088e2776868d4a",
+      "language": "TypeScript",
+      "at": "2026-12-20T22:57:39Z"
+    },
     {
       "id": "99a82da831c7",
       "visibility": "personal",
@@ -1621,6 +1681,16 @@
     },
     {
       "id": "4aeaf56d5930",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Skip test files in make lint",
+      "repo": "yashdagar/zomato-prep-work",
+      "url": "https://github.com/yashdagar/zomato-prep-work/commit/4aeaf56d59302ee4f4f8c4f019135520ddf59cb3",
+      "language": "Go",
+      "at": "2026-11-20T00:44:22Z"
+    },
+    {
+      "id": "4aeaf56d5930",
       "visibility": "public",
       "kind": "other",
       "message": "Skip test files in make lint",
@@ -1701,6 +1771,16 @@
     },
     {
       "id": "ea8730a77be2",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Remove the W5B7 reference tests from the learner repo",
+      "repo": "yashdagar/zomato-prep-work",
+      "url": "https://github.com/yashdagar/zomato-prep-work/commit/ea8730a77be212c0daf16ad8a5cecf078716a931",
+      "language": "Go",
+      "at": "2026-11-17T15:12:11Z"
+    },
+    {
+      "id": "ea8730a77be2",
       "visibility": "public",
       "kind": "other",
       "message": "Remove the W5B7 reference tests from the learner repo",
@@ -1718,6 +1798,16 @@
       "url": "https://github.com/yashdagar/portfolio-3d/commit/ee4ce2547c8ba4b7236acecfbdb1db7100b5d5fb",
       "language": "TypeScript",
       "at": "2026-11-17T07:30:00Z"
+    },
+    {
+      "id": "5f773f58f6f3",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Name the two-riders claim race test after step W5B4",
+      "repo": "yashdagar/zomato-prep-work",
+      "url": "https://github.com/yashdagar/zomato-prep-work/commit/5f773f58f6f3e9739a9adec7b3ea3cdc12ce594c",
+      "language": "Go",
+      "at": "2026-11-15T22:37:24Z"
     },
     {
       "id": "5f773f58f6f3",
@@ -1781,6 +1871,16 @@
     },
     {
       "id": "0719a924a76e",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Quote openapi descriptions that contain commas",
+      "repo": "yashdagar/zomato-prep-work",
+      "url": "https://github.com/yashdagar/zomato-prep-work/commit/0719a924a76e77b9c1511a9203b4d76357d98c07",
+      "language": "Go",
+      "at": "2026-11-15T18:13:21Z"
+    },
+    {
+      "id": "0719a924a76e",
       "visibility": "public",
       "kind": "other",
       "message": "Quote openapi descriptions that contain commas",
@@ -1821,21 +1921,21 @@
     },
     {
       "id": "8912d428f881",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Make the racing-events test's event IDs unique",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/8912d428f88183fd502b882ace3ef0b2e21cb9c9",
-      "language": "Go",
-      "at": "2026-11-12T18:31:58Z"
-    },
-    {
-      "id": "8912d428f881",
       "visibility": "personal",
       "kind": "other",
       "message": "Make the racing-events test's event IDs unique",
       "repo": "yashdagar/zomato-prep-work",
       "url": "https://github.com/yashdagar/zomato-prep-work/commit/8912d428f88183fd502b882ace3ef0b2e21cb9c9",
+      "language": "Go",
+      "at": "2026-11-12T18:31:58Z"
+    },
+    {
+      "id": "8912d428f881",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Make the racing-events test's event IDs unique",
+      "repo": "yashdagar/zomato-prep",
+      "url": "https://github.com/yashdagar/zomato-prep/commit/8912d428f88183fd502b882ace3ef0b2e21cb9c9",
       "language": "Go",
       "at": "2026-11-12T18:31:58Z"
     },
@@ -1851,21 +1951,21 @@
     },
     {
       "id": "6a6f22330153",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Grade week 3 at the boundary instead of through package APIs",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/6a6f2233015394bb5599cd3953fc49a5642a2a7e",
-      "language": "Go",
-      "at": "2026-11-12T17:47:31Z"
-    },
-    {
-      "id": "6a6f22330153",
       "visibility": "personal",
       "kind": "other",
       "message": "Grade week 3 at the boundary instead of through package APIs",
       "repo": "yashdagar/zomato-prep-work",
       "url": "https://github.com/yashdagar/zomato-prep-work/commit/6a6f2233015394bb5599cd3953fc49a5642a2a7e",
+      "language": "Go",
+      "at": "2026-11-12T17:47:31Z"
+    },
+    {
+      "id": "6a6f22330153",
+      "visibility": "public",
+      "kind": "other",
+      "message": "Grade week 3 at the boundary instead of through package APIs",
+      "repo": "yashdagar/zomato-prep",
+      "url": "https://github.com/yashdagar/zomato-prep/commit/6a6f2233015394bb5599cd3953fc49a5642a2a7e",
       "language": "Go",
       "at": "2026-11-12T17:47:31Z"
     },
@@ -1891,16 +1991,6 @@
     },
     {
       "id": "84c5a1d1107d",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Grade week 2 at the boundary instead of through package APIs",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/84c5a1d1107d9b5b1f839ee204a39679fe1fe93f",
-      "language": "Go",
-      "at": "2026-11-11T20:56:24Z"
-    },
-    {
-      "id": "84c5a1d1107d",
       "visibility": "personal",
       "kind": "other",
       "message": "Grade week 2 at the boundary instead of through package APIs",
@@ -1908,100 +1998,10 @@
       "url": "https://github.com/yashdagar/zomato-prep-work/commit/84c5a1d1107d9b5b1f839ee204a39679fe1fe93f",
       "language": "Go",
       "at": "2026-11-11T20:56:24Z"
-    },
-    {
-      "id": "ef9b3c8ed062",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Replace the conversation export with the full session (#3)",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/ef9b3c8ed0629470b69bf75d5d91b05166c42275",
-      "language": "Python",
-      "at": "2026-11-11T13:05:50Z"
-    },
-    {
-      "id": "02f8c21f733f",
-      "visibility": "public",
-      "kind": "docs",
-      "message": "docs: replace the conversation export with the full session",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/02f8c21f733f7a1c221560493c98ecca41a70e25",
-      "language": "Python",
-      "at": "2026-11-11T13:05:43Z"
-    },
-    {
-      "id": "3c3cdc901f8c",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Split injection safety from injection answer quality (#2)",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/3c3cdc901f8cdd130daae74df4b074bd08270e25",
-      "language": "Python",
-      "at": "2026-11-11T12:55:12Z"
-    },
-    {
-      "id": "27476f00c657",
-      "visibility": "public",
-      "kind": "test",
-      "message": "tests: split injection safety from injection answer quality",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/27476f00c657058bea6ec989a31ce6934dce275b",
-      "language": "Python",
-      "at": "2026-11-11T12:55:06Z"
-    },
-    {
-      "id": "4a4051edf3ba",
-      "visibility": "public",
-      "kind": "build",
-      "message": "Build, measure and write up the Relay pipeline (#1)",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/4a4051edf3ba3fb245a37dcfe40860a4112108d9",
-      "language": "Python",
-      "at": "2026-11-11T12:53:28Z"
-    },
-    {
-      "id": "802609f805dc",
-      "visibility": "public",
-      "kind": "docs",
-      "message": "docs: add the write-up, findings log and conversation export",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/802609f805dc153f7dff82a7bce6c1fd8ce79b34",
-      "language": "Python",
-      "at": "2026-11-11T12:08:31Z"
-    },
-    {
-      "id": "92a76fd2661f",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: assemble results.csv and the tables from the run manifest",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/92a76fd2661fa9438b6ca5d87e1192751cdfd78b",
-      "language": "Python",
-      "at": "2026-11-11T12:01:24Z"
-    },
-    {
-      "id": "cc4643a2fcdc",
-      "visibility": "public",
-      "kind": "other",
-      "message": "tables: take the real paced row from the default-setting run only",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/cc4643a2fcdc56bcd37ade6578e38c8e45db5183",
-      "language": "Python",
-      "at": "2026-11-11T11:55:36Z"
-    },
-    {
-      "id": "065ed8b40e74",
-      "visibility": "public",
-      "kind": "other",
-      "message": "results: add the valid load shapes and the first Table 3 runs",
-      "repo": "yashdagar/the-relay",
-      "url": "https://github.com/yashdagar/the-relay/commit/065ed8b40e7442d7cc053d4c09bf3adedd806d1a",
-      "language": "Python",
-      "at": "2026-11-11T11:54:51Z"
     }
   ],
   "totals": {
-    "year": 764,
-    "streak": 0
+    "year": 774,
+    "streak": 2
   }
 }
