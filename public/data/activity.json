@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-22T11:40:12.026Z",
+  "generatedAt": "2026-12-22T18:15:24.218Z",
   "commits": [
+    {
+      "id": "b84f0b55bd51",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "Add sign-in, task descriptions, earlier-day reminders and quiet strict tasks",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/b84f0b55bd51b3eae06cc7afa5d76516651bca5f",
+      "language": "Swift",
+      "at": "2026-12-22T13:05:02Z"
+    },
+    {
+      "id": "ffcc3e46b8bf",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Let the assistant write descriptions and dose steps, and test it on messy messages",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/ffcc3e46b8bf2bfe63184beaaffb050e010006ea",
+      "language": "Swift",
+      "at": "2026-12-22T13:05:02Z"
+    },
+    {
+      "id": "b68b386fbdbd",
+      "visibility": "personal",
+      "kind": "other",
+      "message": "Use whale art on notifications, including eye drops",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/b68b386fbdbd7d317b069a9fd24557dddc1d0689",
+      "language": "Swift",
+      "at": "2026-12-22T13:05:02Z"
+    },
+    {
+      "id": "b947f117476a",
+      "visibility": "personal",
+      "kind": "build",
+      "message": "Build with Xcode and add the Mac app with desktop widgets",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/b947f117476a2c3afc9f22c90be28a6259f8d35d",
+      "language": "Swift",
+      "at": "2026-12-22T13:05:01Z"
+    },
+    {
+      "id": "423d31724a07",
+      "visibility": "personal",
+      "kind": "build",
+      "message": "Build the strict, overdue, lists, journal and review screens",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/423d31724a07c29aa723cd905f3e933eef2da82d",
+      "language": "Swift",
+      "at": "2026-12-21T03:17:48Z"
+    },
+    {
+      "id": "af9275852b0c",
+      "visibility": "personal",
+      "kind": "feat",
+      "message": "Add strict tasks, notes, checklists, lists, day notes, journal and review data",
+      "repo": "yashdagar/docket",
+      "url": "https://github.com/yashdagar/docket/commit/af9275852b0c90a3ae0ecb641beb8cb79abdc8da",
+      "language": "Swift",
+      "at": "2026-12-21T01:12:04Z"
+    },
     {
       "id": "763515a220d0",
       "visibility": "personal",
@@ -1938,70 +1998,10 @@
       "url": "https://github.com/yashdagar/zomato-prep/commit/8912d428f88183fd502b882ace3ef0b2e21cb9c9",
       "language": "Go",
       "at": "2026-11-12T18:31:58Z"
-    },
-    {
-      "id": "730ed08fbb33",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Rewrite week 3 as boundary-graded tickets with test cards",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/730ed08fbb3334b01a5a2a81c8d77b3a017bf472",
-      "language": "TypeScript",
-      "at": "2026-11-12T17:53:49Z"
-    },
-    {
-      "id": "6a6f22330153",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Grade week 3 at the boundary instead of through package APIs",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/6a6f2233015394bb5599cd3953fc49a5642a2a7e",
-      "language": "Go",
-      "at": "2026-11-12T17:47:31Z"
-    },
-    {
-      "id": "6a6f22330153",
-      "visibility": "public",
-      "kind": "other",
-      "message": "Grade week 3 at the boundary instead of through package APIs",
-      "repo": "yashdagar/zomato-prep",
-      "url": "https://github.com/yashdagar/zomato-prep/commit/6a6f2233015394bb5599cd3953fc49a5642a2a7e",
-      "language": "Go",
-      "at": "2026-11-12T17:47:31Z"
-    },
-    {
-      "id": "cb69e2c1115b",
-      "visibility": "public",
-      "kind": "feat",
-      "message": "Add Experiment-8 (Hindi summarization with mT5 and mBART)",
-      "repo": "yashdagar/CLNLP",
-      "url": "https://github.com/yashdagar/CLNLP/commit/cb69e2c1115bbece858ce2b68bee48aa796fee55",
-      "language": "Jupyter Notebook",
-      "at": "2026-11-12T03:51:07Z"
-    },
-    {
-      "id": "886befb51409",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Rewrite week 2 as boundary-graded tickets with test cards",
-      "repo": "yashdagar/portfolio-3d",
-      "url": "https://github.com/yashdagar/portfolio-3d/commit/886befb5140980d62004e236d582d2d9cb778fcc",
-      "language": "TypeScript",
-      "at": "2026-11-11T20:57:49Z"
-    },
-    {
-      "id": "84c5a1d1107d",
-      "visibility": "personal",
-      "kind": "other",
-      "message": "Grade week 2 at the boundary instead of through package APIs",
-      "repo": "yashdagar/zomato-prep-work",
-      "url": "https://github.com/yashdagar/zomato-prep-work/commit/84c5a1d1107d9b5b1f839ee204a39679fe1fe93f",
-      "language": "Go",
-      "at": "2026-11-11T20:56:24Z"
     }
   ],
   "totals": {
-    "year": 774,
-    "streak": 2
+    "year": 780,
+    "streak": 3
   }
 }
